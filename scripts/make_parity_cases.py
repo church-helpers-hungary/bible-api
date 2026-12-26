@@ -4,7 +4,7 @@
 Explicit inputs from the plan's §3 lists plus seeded random sweeps drawn from the D1-shaped mirror,
 so the case list is reproducible:
 
-    python3 scripts/make_parity_cases.py [--db <bible-research>/v2db/out/bible_v2_d1_mirror.sqlite] [--seed 2026]
+    python3 scripts/make_parity_cases.py [--db <bible-research>/pipeline/v2db/out/bible_v2_d1_mirror.sqlite] [--seed 2026]
 
 Each case: {"name", "group", "method", "path", "body"?, "deviation"?}. `deviation` names an agreed
 deviation (§8) under which Python and Rust are expected to differ; parity_v2.py reports those as DEV.
@@ -19,7 +19,12 @@ import sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent          # this repo (bible-api)
-RESEARCH = Path(os.environ.get("BIBLE_RESEARCH", Path(__file__).resolve().parents[2] / "bible-research"))
+def research_out() -> Path:
+    """v2db/out in bible-research: pipeline/v2db since 2026-12-26, v2db in older checkouts."""
+    root = Path(os.environ.get("BIBLE_RESEARCH", Path(__file__).resolve().parents[2] / "bible-research"))
+    new = root / "pipeline" / "v2db" / "out"
+    return new if new.is_dir() and any(new.glob("*.sqlite")) else root / "v2db" / "out"
+
 LAUNCH = ["karoli1908", "rk2011", "kjv", "bsb", "sblgnt", "wlc", "uf", "ruf", "knb", "efo"]   # V2_TRANSLATIONS since M12
 ORDS = {"karoli1908": 1, "rk2011": 2, "kjv": 3, "bsb": 4, "sblgnt": 5, "wlc": 6, "uf": 7, "ruf": 8, "knb": 9, "efo": 10}
 BAD_TRANS = ["foo", "efoo", "", "xyz1", "RK2011", "Sblgnt", "RUF"]   # the last three are valid after lower-casing
@@ -27,7 +32,7 @@ BAD_TRANS = ["foo", "efoo", "", "xyz1", "RK2011", "Sblgnt", "RUF"]   # the last 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--db", default=str(RESEARCH / "v2db" / "out" / "bible_v2_d1_mirror.sqlite"))
+    ap.add_argument("--db", default=str(research_out() / "bible_v2_d1_mirror.sqlite"))
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--out", default=str(ROOT / "scripts" / "parity_cases.json"))
     args = ap.parse_args()

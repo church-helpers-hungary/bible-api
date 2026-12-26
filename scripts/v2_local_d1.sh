@@ -5,11 +5,14 @@
 #
 #   scripts/v2_local_d1.sh [/path/to/bible_v2_d1_mirror.sqlite]
 #
-# The mirror is made by bible-research/v2db/make_d1_mirror.py (+ build_renderings.py for
+# The mirror is made by bible-research/pipeline/v2db/make_d1_mirror.py (+ build_renderings.py for
 # strong_renderings). The source file is copied, never modified.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-SRC="${1:-$(dirname "$0")/../../bible-research/v2db/out/bible_v2_d1_mirror.sqlite}"
+RESEARCH="${BIBLE_RESEARCH:-$PWD/../bible-research}"
+MIRROR="$RESEARCH/pipeline/v2db/out/bible_v2_d1_mirror.sqlite"
+[ -f "$MIRROR" ] || MIRROR="$RESEARCH/v2db/out/bible_v2_d1_mirror.sqlite" # checkouts before 2026-12-26
+SRC="${1:-$MIRROR}"
 DIR=.wrangler/state/v3/d1/miniflare-D1DatabaseObject
 
 # Let wrangler create the local database file for the BIBLE_V2 binding, then find it.

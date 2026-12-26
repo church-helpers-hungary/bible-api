@@ -18,7 +18,7 @@ filler. They test structure, not text.
 
 **Production bundles need the headings.** `infra/build.sh` sets `REQUIRE_LICENSED_HEADINGS=1`, so the build stops
 when the file is missing instead of quietly shipping English headings.
-Generate it with `v2db/gen_rust_static.py` in
+Generate it with `pipeline/v2db/gen_rust_static.py` in
 [bible-research](https://github.com/church-helpers-hungary/bible-research).
 
 | Translation | Rights |

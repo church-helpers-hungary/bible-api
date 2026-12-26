@@ -2,7 +2,7 @@
 """SQL files for the remote bible_v2 data load (docs/DEPLOYMENT.md, step 1). Writes files only;
 running them against the remote D1 is the owner's step (`wrangler d1 execute bible_v2 --remote --file`).
 
-    python3 scripts/v2_remote_load_sql.py [--db <bible-research>/v2db/out/bible_v2_d1_mirror.sqlite] [--out remote_load]
+    python3 scripts/v2_remote_load_sql.py [--db <bible-research>/pipeline/v2db/out/bible_v2_d1_mirror.sqlite] [--out remote_load]
 
 Source: the D1-shaped mirror (make_d1_mirror.py + build_renderings.py + build_option_b.py), the data
 the parity runs used. Every statement is idempotent (INSERT OR REPLACE / UPDATE ... WHERE id), so a
@@ -22,7 +22,14 @@ import sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MIRROR = Path(os.environ.get("BIBLE_RESEARCH", Path(__file__).resolve().parents[2] / "bible-research")) / "v2db/out/bible_v2_d1_mirror.sqlite"
+def research_out() -> Path:
+    """v2db/out in bible-research: pipeline/v2db since 2026-12-26, v2db in older checkouts."""
+    root = Path(os.environ.get("BIBLE_RESEARCH", Path(__file__).resolve().parents[2] / "bible-research"))
+    new = root / "pipeline" / "v2db" / "out"
+    return new if new.is_dir() and any(new.glob("*.sqlite")) else root / "v2db" / "out"
+
+
+MIRROR = research_out() / "bible_v2_d1_mirror.sqlite"
 
 CHECKS = """\
 SELECT 'verses' AS t, id / 100000000 AS ord, count(*) AS n, sum(length(text)) AS chars FROM verses GROUP BY 2;
@@ -143,7 +150,7 @@ SELECT 'name_forms' AS t, count(*) AS n, sum(length(form) + length(names)) AS ch
 
 
 def m14(con, out: Path, chunk: int) -> int:
-    """M14 tables (migration 0006, bible-research/v2db/build_graph_d1.py): INSERT OR REPLACE, idempotent."""
+    """M14 tables (migration 0006, bible-research/pipeline/v2db/build_graph_d1.py): INSERT OR REPLACE, idempotent."""
     forms = [f"INSERT OR REPLACE INTO name_forms (ord, form, names, other) VALUES ({o}, {q(f)}, {q(n)}, {x});"
              for o, f, n, x in con.execute("SELECT ord, form, names, other FROM name_forms ORDER BY ord, form")]
     hu = [f"INSERT OR REPLACE INTO hu_en (en, hu) VALUES ({q(e)}, {q(h)});"
@@ -166,7 +173,7 @@ def m14(con, out: Path, chunk: int) -> int:
 
 
 def m15(con, out: Path, chunk: int) -> int:
-    """word_links (migration 0007, bible-research/v2db/build_word_links.py): INSERT OR REPLACE, idempotent."""
+    """word_links (migration 0007, bible-research/pipeline/v2db/build_word_links.py): INSERT OR REPLACE, idempotent."""
     links = [f"INSERT OR REPLACE INTO word_links (id, links) VALUES ({i}, {q(x)});"
              for i, x in con.execute("SELECT id, links FROM word_links ORDER BY id")]
     made = write_chunks(out, "m15_01_word_links", links, chunk)
@@ -178,7 +185,7 @@ def m15(con, out: Path, chunk: int) -> int:
 
 
 def m17(con, out: Path, chunk: int) -> int:
-    """hu_forms (migration 0009, bible-research/v2db/build_hu_forms.py): 500 rows a statement,
+    """hu_forms (migration 0009, bible-research/pipeline/v2db/build_hu_forms.py): 500 rows a statement,
     INSERT OR REPLACE, idempotent."""
     rows = con.execute("SELECT form, word, sure FROM hu_forms ORDER BY form").fetchall()
     stmts = ["INSERT OR REPLACE INTO hu_forms (form, word, sure) VALUES "
