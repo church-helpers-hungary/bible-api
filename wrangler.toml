@@ -1,21 +1,44 @@
 name = "rust-api"
 main = "build/worker/shim.mjs"
-compatibility_date = "2025-01-17"
+compatibility_date = "2026-11-14"
 workers_dev = true
 
 [vars]
 ALLOWED_ORIGINS = "http://localhost:3000,https://*.nyiregyhazimetodista.hu,https://stream.nyiregyhazimetodista.hu,http://stream.nyiregyhazimetodista.hu"
+# v2 (plan §8 deviation 6, §10). Switches: anything but "on" is off.
+V2_TRANSLATIONS = "karoli1908,rk2011,kjv,bsb,sblgnt,wlc,uf,ruf,knb,efo"
+GET_CACHE = "off"
+SEARCH_CACHE = "off"
+SEARCH_CACHE_TTL = "86400"
+DATA_VERSION = "dev"
+CROSS_LANG_WEIGHT = "0.75"
+SERMON_MIN_COS = "0.65"
+QDRANT_COLLECTION = "bible_bge_m3_1024"
 
 [[d1_databases]]
 binding = "SEARCH_DB"
 database_name = "search_translations"
 database_id = "106a5169-cdfd-4c9e-96df-3a8bd5d1f2f2"
 
+# v2 API database (integer-key schema, migrations_v2/). Local runs use a D1-shaped mirror copied
+# into .wrangler/state (see scripts/v2_local_d1.sh); never written from this repo.
+[[d1_databases]]
+binding = "BIBLE_V2"
+database_name = "bible_v2"
+database_id = "cfa906b8-7369-4295-869e-54d66a343224"
+migrations_dir = "migrations_v2"
+
+# Workers AI (query embedding @cf/baai/bge-m3). QDRANT_URL and QDRANT_API_KEY are not in this file:
+# locally in .dev.vars (gitignored), deployed via `wrangler secret put` (the cluster URL stays private).
+[ai]
+binding = "AI"
+remote = true   # wrangler dev: Workers AI has no local runtime, inference runs on the account
+
 [build]
-command = "cargo install -q worker-build && worker-build --release"
+command = "cargo install -q worker-build --version 0.9.0 --locked && worker-build --release"
 
 [env.production]
-vars = { ENVIRONMENT = "production", ALLOWED_ORIGINS = "http://localhost:3000,https://*.nyiregyhazimetodista.hu,https://stream.nyiregyhazimetodista.hu,http://stream.nyiregyhazimetodista.hu" }
+vars = { ENVIRONMENT = "production", GET_CACHE = "on", SEARCH_CACHE = "on", DATA_VERSION = "2026-11-14", V2_TRANSLATIONS = "karoli1908,rk2011,kjv,bsb,sblgnt,wlc,uf,ruf,knb,efo", SEARCH_CACHE_TTL = "86400", CROSS_LANG_WEIGHT = "0.75", SERMON_MIN_COS = "0.65", QDRANT_COLLECTION = "bible_bge_m3_1024", ALLOWED_ORIGINS = "http://localhost:3000,https://*.nyiregyhazimetodista.hu,https://stream.nyiregyhazimetodista.hu,http://stream.nyiregyhazimetodista.hu" }
 
 [[env.production.d1_databases]]
 binding = "SEARCH_DB"
@@ -27,9 +50,23 @@ pattern = "api.nyiregyhazimetodista.hu/*"
 zone_name = "nyiregyhazimetodista.hu"
 
 [env.staging]
-vars = { ENVIRONMENT = "staging", ALLOWED_ORIGINS = "http://localhost:3000,https://*.nyiregyhazimetodista.hu,https://stream.nyiregyhazimetodista.hu,http://stream.nyiregyhazimetodista.hu" }
+vars = { ENVIRONMENT = "staging", GET_CACHE = "on", SEARCH_CACHE = "off", DATA_VERSION = "2026-11-14", V2_TRANSLATIONS = "karoli1908,rk2011,kjv,bsb,sblgnt,wlc,uf,ruf,knb,efo", SEARCH_CACHE_TTL = "86400", CROSS_LANG_WEIGHT = "0.75", SERMON_MIN_COS = "0.65", QDRANT_COLLECTION = "bible_bge_m3_1024", ALLOWED_ORIGINS = "http://localhost:3000,https://*.nyiregyhazimetodista.hu,https://stream.nyiregyhazimetodista.hu,http://stream.nyiregyhazimetodista.hu" }
 
 [[env.staging.d1_databases]]
 binding = "SEARCH_DB"
 database_name = "search_translations"
 database_id = "106a5169-cdfd-4c9e-96df-3a8bd5d1f2f2"
+
+[[env.staging.d1_databases]]
+binding = "BIBLE_V2"
+database_name = "bible_v2"
+database_id = "cfa906b8-7369-4295-869e-54d66a343224"
+migrations_dir = "migrations_v2"
+
+[env.staging.ai]
+binding = "AI"
+
+# Workers Logs for staging: per-invocation CPU time in the dashboard (fallback for wrangler tail)
+[env.staging.observability]
+enabled = true
+head_sampling_rate = 1

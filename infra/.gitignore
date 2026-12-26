@@ -1,0 +1,13 @@
+# local state and secrets: never commit
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+# `terraform show -json` output contains the secret_text values in plain text
+*.tfplan.json
+terraform.tfvars
+crash.log
+# build output of ./build.sh
+dist/
+# static build of the beta frontend (./build_beta.sh)
+beta_dist/

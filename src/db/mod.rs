@@ -253,7 +253,7 @@ pub async fn get_verse_text_with_translation(
             return Err(worker::Error::RustError(format!(
                 "Book '{}' not found in mapping",
                 parsed_ref.book
-            )))
+            )));
         }
     };
 

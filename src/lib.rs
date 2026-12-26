@@ -6,6 +6,7 @@ mod db;
 mod parser;
 mod response_builders;
 mod types;
+pub mod v2;
 
 #[cfg(test)]
 mod lib_spec;
@@ -713,11 +714,11 @@ fn normalize_chapter_verse_format(cv_str: &str) -> String {
     cv_str
         .replace(',', ":") // 2,2 -> 2:2
         .replace('.', ",") // 3.4 -> 3,4 (for multiple verses in same chapter)
-                           // Keep semicolons for multiple ranges
+    // Keep semicolons for multiple ranges
 }
 
 #[event(fetch)]
-pub async fn main(req: Request, env: Env, _ctx: worker::Context) -> Result<Response> {
+pub async fn main(req: Request, env: Env, ctx: worker::Context) -> Result<Response> {
     console_error_panic_hook::set_once();
     let allowed_origins = env.var("ALLOWED_ORIGINS")?.to_string();
 
@@ -734,18 +735,35 @@ pub async fn main(req: Request, env: Env, _ctx: worker::Context) -> Result<Respo
         let headers = response.headers_mut();
         headers.set("Access-Control-Allow-Origin", &allowed_origin)?;
         headers.set("Access-Control-Allow-Methods", "GET, POST, OPTIONS")?;
-        headers.set("Access-Control-Allow-Headers", "Content-Type")?;
+        if req.path() == v2::mcp::PATH {
+            // browser-based MCP clients (e.g. the MCP Inspector) send these
+            headers.set(
+                "Access-Control-Allow-Headers",
+                "Content-Type, Accept, Mcp-Protocol-Version, Mcp-Session-Id, Authorization",
+            )?;
+        } else {
+            headers.set("Access-Control-Allow-Headers", "Content-Type")?;
+        }
         headers.set("Access-Control-Max-Age", "86400")?;
+        if req.path().starts_with("/v2/") {
+            headers.set(v2::cache::HEADER, "off")?;
+        }
         return Ok(response);
     }
 
-    let mut response = Router::new()
-        .get_async("/suggest/:term", search_suggestions_handler)
-        .get_async("/suggest/:term/:translation", search_suggestions_handler)
-        .get_async("/swagger", swagger_handler)
-        .get_async("/openapi.yaml", openapi_handler)
-        .run(req, env)
-        .await?;
+    let mut response = if req.path() == "/robots.txt" {
+        robots_response()?
+    } else if req.path().starts_with("/v2/") {
+        v2::handle(req, env, &ctx).await?
+    } else {
+        Router::new()
+            .get_async("/suggest/:term", search_suggestions_handler)
+            .get_async("/suggest/:term/:translation", search_suggestions_handler)
+            .get_async("/swagger", swagger_handler)
+            .get_async("/openapi.yaml", openapi_handler)
+            .run(req, env)
+            .await?
+    };
 
     // Add CORS headers
     let headers = response.headers_mut();
@@ -755,8 +773,24 @@ pub async fn main(req: Request, env: Env, _ctx: worker::Context) -> Result<Respo
     if allowed_origin != "*" {
         headers.set("Access-Control-Allow-Credentials", "true")?;
     }
+    // public API, but not for search engines or crawlers (docs/design/mcp-server.md §8)
+    headers.set("X-Robots-Tag", "noindex, nofollow")?;
 
     Ok(response)
+}
+
+/// `/robots.txt`: no crawling of the API. Cloudflare's managed robots.txt is prepended to this file
+/// and starts with `User-agent: *` / `Allow: /`; per RFC 9309 the longest matching rule wins, so the
+/// path rules below (longer than "/") still apply to every crawler.
+const ROBOTS_TXT: &str = "User-agent: *\nDisallow: /v2/\nDisallow: /suggest/\nDisallow: /swagger\nDisallow: /openapi.yaml\n";
+
+fn robots_response() -> Result<Response> {
+    let mut r = Response::ok(ROBOTS_TXT)?;
+    r.headers_mut()
+        .set("Content-Type", "text/plain; charset=utf-8")?;
+    r.headers_mut()
+        .set("Cache-Control", "public, max-age=86400")?;
+    Ok(r)
 }
 
 // Stub handlers for queue and scheduled events to provide exports

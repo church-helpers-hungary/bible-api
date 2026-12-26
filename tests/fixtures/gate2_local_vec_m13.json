@@ -1,0 +1,1188 @@
+{
+ "POST /v2/search {\"q\": \"Psalms 151\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 502.0,
+  "io_p50": 498.0,
+  "d1_statements": 5.0,
+  "d1_rows_read": 189.0
+ },
+ "POST /v2/search {\"q\": \"Psalms 151\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 488.0,
+  "io_p50": 484.0,
+  "d1_statements": 5.0,
+  "d1_rows_read": 189.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3 16\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 714.0,
+  "io_p50": 712.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 513.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3 16\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 386.0,
+  "io_p50": 383.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 418.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 505.0,
+  "io_p50": 499.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 478.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 487.0,
+  "io_p50": 485.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 310.0
+ },
+ "POST /v2/search {\"q\": \"Kor 13\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 815.0,
+  "io_p50": 811.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 283.0
+ },
+ "POST /v2/search {\"q\": \"Kor 13\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 410.0,
+  "io_p50": 407.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 407.0
+ },
+ "POST /v2/search {\"q\": \"Song of Songs 2:1\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 487.0,
+  "io_p50": 484.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 208.0
+ },
+ "POST /v2/search {\"q\": \"Song of Songs 2:1\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 478.0,
+  "io_p50": 475.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 249.0
+ },
+ "POST /v2/search {\"q\": \"M\u00f3zes 1\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 399.0,
+  "io_p50": 395.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 636.0
+ },
+ "POST /v2/search {\"q\": \"M\u00f3zes 1\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 397.0,
+  "io_p50": 393.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 458.0
+ },
+ "POST /v2/search {\"q\": \"Mal 3,24\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 404.0,
+  "io_p50": 399.0,
+  "d1_statements": 4.0,
+  "d1_rows_read": 1274.0
+ },
+ "POST /v2/search {\"q\": \"Mal 3,24\", \"lang\": \"en\"}": {
+  "compute_p50": 8.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 478.0,
+  "io_p50": 470.0,
+  "d1_statements": 4.0,
+  "d1_rows_read": 1270.0
+ },
+ "POST /v2/search {\"q\": \"Jude 3\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 389.0,
+  "io_p50": 385.0,
+  "d1_statements": 4.0,
+  "d1_rows_read": 297.0
+ },
+ "POST /v2/search {\"q\": \"Jude 3\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 502.0,
+  "io_p50": 498.0,
+  "d1_statements": 4.0,
+  "d1_rows_read": 178.0
+ },
+ "POST /v2/search {\"q\": \"G26G25\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 450.0,
+  "io_p50": 444.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1391.0
+ },
+ "POST /v2/search {\"q\": \"G26G25\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 390.0,
+  "io_p50": 385.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 964.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 477.0,
+  "io_p50": 473.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 373.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 483.0,
+  "io_p50": 480.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 679.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 515.0,
+  "io_p50": 510.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 518.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 489.0,
+  "io_p50": 485.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 292.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 401.0,
+  "io_p50": 398.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 726.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 385.0,
+  "io_p50": 379.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 395.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 474.0,
+  "io_p50": 468.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 595.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 391.0,
+  "io_p50": 387.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 381.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 9.0,
+  "compute_max": 9.0,
+  "total_p50": 479.0,
+  "io_p50": 472.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1359.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 492.0,
+  "io_p50": 486.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 947.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 392.0,
+  "io_p50": 388.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 545.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 405.0,
+  "io_p50": 400.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 339.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 389.0,
+  "io_p50": 383.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1123.0
+ },
+ "POST /v2/search {\"q\": \"Isten szeretete\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 395.0,
+  "io_p50": 389.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 898.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 392.0,
+  "io_p50": 384.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1661.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 406.0,
+  "io_p50": 400.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1548.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 492.0,
+  "io_p50": 487.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1796.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 390.0,
+  "io_p50": 385.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1666.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 394.0,
+  "io_p50": 390.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1386.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 484.0,
+  "io_p50": 477.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1386.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 486.0,
+  "io_p50": 483.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1386.0
+ },
+ "POST /v2/search {\"q\": \"a hegyi besz\u00e9d\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 593.0,
+  "io_p50": 589.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1386.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 487.0,
+  "io_p50": 482.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1252.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 607.0,
+  "io_p50": 600.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1252.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 389.0,
+  "io_p50": 383.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1346.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 475.0,
+  "io_p50": 470.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1346.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 711.0,
+  "io_p50": 707.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1051.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 401.0,
+  "io_p50": 395.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1051.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 403.0,
+  "io_p50": 399.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1051.0
+ },
+ "POST /v2/search {\"q\": \"hegyi besz\u00e9d boldogmond\u00e1sok\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 492.0,
+  "io_p50": 486.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1051.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 402.0,
+  "io_p50": 399.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 235.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 485.0,
+  "io_p50": 481.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 225.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 11.0,
+  "compute_max": 11.0,
+  "total_p50": 390.0,
+  "io_p50": 383.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1319.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 488.0,
+  "io_p50": 484.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 592.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 489.0,
+  "io_p50": 485.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 306.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 389.0,
+  "io_p50": 386.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 253.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 481.0,
+  "io_p50": 474.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1322.0
+ },
+ "POST /v2/search {\"q\": \"megbocs\u00e1t\u00e1s\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 490.0,
+  "io_p50": 486.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 551.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 396.0,
+  "io_p50": 390.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1361.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 390.0,
+  "io_p50": 382.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1225.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 492.0,
+  "io_p50": 485.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1433.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 388.0,
+  "io_p50": 382.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1353.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 512.0,
+  "io_p50": 506.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1220.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 390.0,
+  "io_p50": 385.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 959.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 8.0,
+  "compute_p95": 11.0,
+  "compute_max": 11.0,
+  "total_p50": 482.0,
+  "io_p50": 475.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1361.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e9zus felt\u00e1mad\u00e1sa\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 394.0,
+  "io_p50": 387.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1355.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 386.0,
+  "io_p50": 381.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 520.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 391.0,
+  "io_p50": 387.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 578.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 399.0,
+  "io_p50": 394.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1372.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 515.0,
+  "io_p50": 510.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 765.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 474.0,
+  "io_p50": 470.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 648.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 399.0,
+  "io_p50": 394.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 578.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 390.0,
+  "io_p50": 385.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 887.0
+ },
+ "POST /v2/search {\"q\": \"ne f\u00e9ljetek\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 401.0,
+  "io_p50": 395.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 611.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 396.0,
+  "io_p50": 391.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 954.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 401.0,
+  "io_p50": 396.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 934.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 494.0,
+  "io_p50": 486.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1830.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 2.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 397.0,
+  "io_p50": 393.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1179.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 399.0,
+  "io_p50": 392.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1026.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 391.0,
+  "io_p50": 386.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 907.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 661.0,
+  "io_p50": 655.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1495.0
+ },
+ "POST /v2/search {\"q\": \"love your enemies\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 389.0,
+  "io_p50": 383.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1127.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 392.0,
+  "io_p50": 388.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 597.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 392.0,
+  "io_p50": 387.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 468.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 393.0,
+  "io_p50": 388.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1559.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 398.0,
+  "io_p50": 394.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 692.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 484.0,
+  "io_p50": 480.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 651.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 399.0,
+  "io_p50": 397.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 468.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 8.0,
+  "compute_p95": 9.0,
+  "compute_max": 9.0,
+  "total_p50": 440.0,
+  "io_p50": 432.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1369.0
+ },
+ "POST /v2/search {\"q\": \"the good shepherd\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 485.0,
+  "io_p50": 481.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 731.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 396.0,
+  "io_p50": 390.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 392.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 395.0,
+  "io_p50": 391.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 288.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 397.0,
+  "io_p50": 391.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1171.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 670.0,
+  "io_p50": 664.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 488.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 400.0,
+  "io_p50": 395.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 489.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 397.0,
+  "io_p50": 394.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 288.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 8.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 389.0,
+  "io_p50": 381.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1122.0
+ },
+ "POST /v2/search {\"q\": \"faith without works\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 489.0,
+  "io_p50": 485.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 564.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 566.0,
+  "io_p50": 564.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 256.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 390.0,
+  "io_p50": 387.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 211.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 396.0,
+  "io_p50": 389.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1232.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 392.0,
+  "io_p50": 388.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 341.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 398.0,
+  "io_p50": 395.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 312.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 394.0,
+  "io_p50": 390.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 211.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 8.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 404.0,
+  "io_p50": 398.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1090.0
+ },
+ "POST /v2/search {\"q\": \"where was Jesus born\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 485.0,
+  "io_p50": 481.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 460.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 394.0,
+  "io_p50": 387.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 563.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 401.0,
+  "io_p50": 397.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 191.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 486.0,
+  "io_p50": 478.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1760.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 471.0,
+  "io_p50": 466.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 788.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 392.0,
+  "io_p50": 389.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 449.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 390.0,
+  "io_p50": 387.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 191.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 473.0,
+  "io_p50": 470.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 559.0
+ },
+ "POST /v2/search {\"q\": \"a\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 392.0,
+  "io_p50": 386.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 639.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 387.0,
+  "io_p50": 383.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 288.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 3.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 503.0,
+  "io_p50": 500.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 70.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 586.0,
+  "io_p50": 579.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1048.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 491.0,
+  "io_p50": 487.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 575.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 395.0,
+  "io_p50": 391.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 250.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 400.0,
+  "io_p50": 398.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 230.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 477.0,
+  "io_p50": 471.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 984.0
+ },
+ "POST /v2/search {\"q\": \"\ud83d\ude42\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 486.0,
+  "io_p50": 479.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 547.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 391.0,
+  "io_p50": 385.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 362.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 481.0,
+  "io_p50": 477.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 332.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 395.0,
+  "io_p50": 388.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1442.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"hu\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 392.0,
+  "io_p50": 390.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 447.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 502.0,
+  "io_p50": 496.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 420.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 1, \"window_weight\": 0, \"pericope_weight\": 0}}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 397.0,
+  "io_p50": 391.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 293.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0, \"window_weight\": 0, \"pericope_weight\": 1}}": {
+  "compute_p50": 7.0,
+  "compute_p95": 9.0,
+  "compute_max": 9.0,
+  "total_p50": 397.0,
+  "io_p50": 390.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1181.0
+ },
+ "POST /v2/search {\"q\": \"Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten Isten szeretete\", \"lang\": \"en\", \"fusion\": {\"verse_weight\": 0.2, \"window_weight\": 0.5, \"pericope_weight\": 0.3}}": {
+  "compute_p50": 5.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 487.0,
+  "io_p50": 480.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 534.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"fusion\": {\"verse_weight\": 0.5, \"window_weight\": 0.25, \"pericope_weight\": 0.25}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 606.0,
+  "io_p50": 603.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 478.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"fusion\": {}}": {
+  "compute_p50": 4.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 392.0,
+  "io_p50": 388.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 478.0
+ },
+ "POST /v2/search {\"q\": \"szeretet\", \"fusion\": null}": {
+  "compute_p50": 2.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 593.0,
+  "io_p50": 589.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 478.0
+ },
+ "__all__": {
+  "n": 399,
+  "p50": 5.0,
+  "p95": 8.0,
+  "p99": 9.0,
+  "max": 11.0
+ }
+}

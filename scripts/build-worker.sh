@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "🔧 Installing worker-build if not already installed..."
-cargo install -q worker-build
+cargo install -q worker-build --version 0.9.0 --locked
 
 echo "🏗️  Building Cloudflare Worker..."
 worker-build --release

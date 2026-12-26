@@ -1,0 +1,3573 @@
+{
+ "POST /v2/search {\"q\": \"Mit tan\u00edt J\u00e9zus arr\u00f3l, hogy ne agg\u00f3djunk a holnap \u00e9s a meg\u00e9lhet\u00e9s miatt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 8.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 429.0,
+  "io_p50": 421.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 568.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt J\u00e9zus arr\u00f3l, hogy ne agg\u00f3djunk a holnap \u00e9s a meg\u00e9lhet\u00e9s miatt?\", \"lang\": \"en\"}": {
+  "compute_p50": 12.0,
+  "compute_p95": 12.0,
+  "compute_max": 12.0,
+  "total_p50": 792.0,
+  "io_p50": 780.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 525.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely mondja, hogy Isten annyira szerette a vil\u00e1got, hogy egysz\u00fcl\u00f6tt Fi\u00e1t adta \u00e9rte?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 387.0,
+  "io_p50": 382.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 554.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely mondja, hogy Isten annyira szerette a vil\u00e1got, hogy egysz\u00fcl\u00f6tt Fi\u00e1t adta \u00e9rte?\", \"lang\": \"en\"}": {
+  "compute_p50": 8.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 486.0,
+  "io_p50": 478.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 457.0
+ },
+ "POST /v2/search {\"q\": \"Hol tal\u00e1lhat\u00f3 az \u00dar im\u00e1ds\u00e1ga, amely \u00fagy tan\u00edt im\u00e1dkozni, hogy mi Aty\u00e1nk a mennyekben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 483.0,
+  "io_p50": 479.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 110.0
+ },
+ "POST /v2/search {\"q\": \"Hol tal\u00e1lhat\u00f3 az \u00dar im\u00e1ds\u00e1ga, amely \u00fagy tan\u00edt im\u00e1dkozni, hogy mi Aty\u00e1nk a mennyekben?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 398.0,
+  "io_p50": 396.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 105.0
+ },
+ "POST /v2/search {\"q\": \"Melyik zsolt\u00e1r besz\u00e9l arr\u00f3l, hogy az \u00dar a p\u00e1sztorom \u00e9s nem szenvedek hi\u00e1nyt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 391.0,
+  "io_p50": 386.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 246.0
+ },
+ "POST /v2/search {\"q\": \"Melyik zsolt\u00e1r besz\u00e9l arr\u00f3l, hogy az \u00dar a p\u00e1sztorom \u00e9s nem szenvedek hi\u00e1nyt?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 690.0,
+  "io_p50": 685.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 236.0
+ },
+ "POST /v2/search {\"q\": \"H\u00e1nyszor kell megbocs\u00e1tanom a testv\u00e9remnek P\u00e9ter k\u00e9rd\u00e9se alapj\u00e1n: csak h\u00e9tszer?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 423.0,
+  "io_p50": 419.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 536.0
+ },
+ "POST /v2/search {\"q\": \"H\u00e1nyszor kell megbocs\u00e1tanom a testv\u00e9remnek P\u00e9ter k\u00e9rd\u00e9se alapj\u00e1n: csak h\u00e9tszer?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 377.0,
+  "io_p50": 372.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 412.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond P\u00e1l apostol a szeretet himnusz\u00e1ban arr\u00f3l, hogy a szeretet t\u00fcrelmes \u00e9s j\u00f3s\u00e1gos?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 394.0,
+  "io_p50": 390.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 349.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond P\u00e1l apostol a szeretet himnusz\u00e1ban arr\u00f3l, hogy a szeretet t\u00fcrelmes \u00e9s j\u00f3s\u00e1gos?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 592.0,
+  "io_p50": 586.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 326.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja a Biblia, hogy a hit a rem\u00e9lt dolgokban val\u00f3 bizalom \u00e9s a l\u00e1thatatlanok bizonyoss\u00e1ga?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 486.0,
+  "io_p50": 480.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 388.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja a Biblia, hogy a hit a rem\u00e9lt dolgokban val\u00f3 bizalom \u00e9s a l\u00e1thatatlanok bizonyoss\u00e1ga?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 390.0,
+  "io_p50": 384.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 334.0
+ },
+ "POST /v2/search {\"q\": \"Melyik vers sz\u00f3l arr\u00f3l, hogy mindenre van er\u0151m Krisztusban, aki meger\u0151s\u00edt engem?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 407.0,
+  "io_p50": 401.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 682.0
+ },
+ "POST /v2/search {\"q\": \"Melyik vers sz\u00f3l arr\u00f3l, hogy mindenre van er\u0151m Krisztusban, aki meger\u0151s\u00edt engem?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 387.0,
+  "io_p50": 380.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 644.0
+ },
+ "POST /v2/search {\"q\": \"Mit v\u00e1laszolt J\u00e9zus, amikor megk\u00e9rdezt\u00e9k t\u0151le, melyik a legnagyobb parancsolat a t\u00f6rv\u00e9nyben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 468.0,
+  "io_p50": 463.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 405.0
+ },
+ "POST /v2/search {\"q\": \"Mit v\u00e1laszolt J\u00e9zus, amikor megk\u00e9rdezt\u00e9k t\u0151le, melyik a legnagyobb parancsolat a t\u00f6rv\u00e9nyben?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 513.0,
+  "io_p50": 506.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 482.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3 a misszi\u00f3i parancs, hogy tegyetek tan\u00edtv\u00e1nny\u00e1 minden n\u00e9pet \u00e9s keresztelj\u00e9tek meg \u0151ket?\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 491.0,
+  "io_p50": 484.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 497.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3 a misszi\u00f3i parancs, hogy tegyetek tan\u00edtv\u00e1nny\u00e1 minden n\u00e9pet \u00e9s keresztelj\u00e9tek meg \u0151ket?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 391.0,
+  "io_p50": 386.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 542.0
+ },
+ "POST /v2/search {\"q\": \"Melyik p\u00e9ldabesz\u00e9d figyelmeztet arra, hogy b\u00edzz\u00e1l az \u00darban teljes sz\u00edvedb\u0151l \u00e9s ne a saj\u00e1t eszedre t\u00e1maszkodj?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 605.0,
+  "io_p50": 599.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 553.0
+ },
+ "POST /v2/search {\"q\": \"Melyik p\u00e9ldabesz\u00e9d figyelmeztet arra, hogy b\u00edzz\u00e1l az \u00darban teljes sz\u00edvedb\u0151l \u00e9s ne a saj\u00e1t eszedre t\u00e1maszkodj?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 1587.0,
+  "io_p50": 1582.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 551.0
+ },
+ "POST /v2/search {\"q\": \"Mit sorol fel a Galata lev\u00e9l a L\u00e9lek gy\u00fcm\u00f6lcsek\u00e9nt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 709.0,
+  "io_p50": 706.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 597.0
+ },
+ "POST /v2/search {\"q\": \"Mit sorol fel a Galata lev\u00e9l a L\u00e9lek gy\u00fcm\u00f6lcsek\u00e9nt?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 466.0,
+  "io_p50": 462.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 316.0
+ },
+ "POST /v2/search {\"q\": \"Hol van meg\u00edrva a T\u00edzparancsolatban, hogy tiszteld ap\u00e1dat \u00e9s any\u00e1dat, hogy hossz\u00fa \u00e9let\u0171 l\u00e9gy?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 391.0,
+  "io_p50": 386.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 310.0
+ },
+ "POST /v2/search {\"q\": \"Hol van meg\u00edrva a T\u00edzparancsolatban, hogy tiszteld ap\u00e1dat \u00e9s any\u00e1dat, hogy hossz\u00fa \u00e9let\u0171 l\u00e9gy?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 592.0,
+  "io_p50": 588.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 263.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely mondja, hogy a b\u0171n zsoldja a hal\u00e1l, Isten kegyelmi aj\u00e1nd\u00e9ka pedig az \u00f6r\u00f6k \u00e9let?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 582.0,
+  "io_p50": 577.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 582.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely mondja, hogy a b\u0171n zsoldja a hal\u00e1l, Isten kegyelmi aj\u00e1nd\u00e9ka pedig az \u00f6r\u00f6k \u00e9let?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 493.0,
+  "io_p50": 490.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 471.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy \u0151 az \u00fat, az igazs\u00e1g \u00e9s az \u00e9let, \u00e9s senki sem jut az Aty\u00e1hoz csak \u00e1ltala?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 423.0,
+  "io_p50": 418.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 630.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy \u0151 az \u00fat, az igazs\u00e1g \u00e9s az \u00e9let, \u00e9s senki sem jut az Aty\u00e1hoz csak \u00e1ltala?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 477.0,
+  "io_p50": 471.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 674.0
+ },
+ "POST /v2/search {\"q\": \"Melyik \u00f3sz\u00f6vets\u00e9gi pr\u00f3f\u00e9cia j\u00f6vend\u00f6li meg, hogy a Messi\u00e1s Betlehemben fog megsz\u00fcletni?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 890.0,
+  "io_p50": 885.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 484.0
+ },
+ "POST /v2/search {\"q\": \"Melyik \u00f3sz\u00f6vets\u00e9gi pr\u00f3f\u00e9cia j\u00f6vend\u00f6li meg, hogy a Messi\u00e1s Betlehemben fog megsz\u00fcletni?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 685.0,
+  "io_p50": 680.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 651.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja \u00c9zsai\u00e1s a szenved\u0151 szolg\u00e1r\u00f3l, hogy a mi v\u00e9tkeink miatt kapott sebeket \u00e9s b\u00e9kess\u00e9g\u00fcnk b\u00fcntet\u00e9se rajta volt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 488.0,
+  "io_p50": 482.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 530.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja \u00c9zsai\u00e1s a szenved\u0151 szolg\u00e1r\u00f3l, hogy a mi v\u00e9tkeink miatt kapott sebeket \u00e9s b\u00e9kess\u00e9g\u00fcnk b\u00fcntet\u00e9se rajta volt?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 405.0,
+  "io_p50": 398.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 508.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Filippi lev\u00e9l arr\u00f3l, hogy semmi\u00e9rt se agg\u00f3djatok, hanem im\u00e1ds\u00e1gban \u00e9s h\u00e1laad\u00e1ssal t\u00e1rj\u00e1tok k\u00e9r\u00e9seiteket Isten el\u00e9?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 588.0,
+  "io_p50": 583.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 223.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Filippi lev\u00e9l arr\u00f3l, hogy semmi\u00e9rt se agg\u00f3djatok, hanem im\u00e1ds\u00e1gban \u00e9s h\u00e1laad\u00e1ssal t\u00e1rj\u00e1tok k\u00e9r\u00e9seiteket Isten el\u00e9?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 395.0,
+  "io_p50": 390.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 241.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3, hogy az istenszeret\u0151knek minden a javukra szolg\u00e1l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 459.0,
+  "io_p50": 456.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 498.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3, hogy az istenszeret\u0151knek minden a javukra szolg\u00e1l?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 631.0,
+  "io_p50": 625.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 506.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely tan\u00edtja, hogy kegyelemb\u0151l van \u00fcdv\u00f6ss\u00e9getek hit \u00e1ltal, nem cselekedetekb\u0151l, hogy senki se dicsekedj\u00e9k?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 421.0,
+  "io_p50": 416.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 169.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely tan\u00edtja, hogy kegyelemb\u0151l van \u00fcdv\u00f6ss\u00e9getek hit \u00e1ltal, nem cselekedetekb\u0151l, hogy senki se dicsekedj\u00e9k?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 565.0,
+  "io_p50": 561.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 287.0
+ },
+ "POST /v2/search {\"q\": \"Hol hasonl\u00edtja a zsolt\u00e1ros Isten ig\u00e9j\u00e9t a l\u00e1bunk el\u0151tt vil\u00e1g\u00edt\u00f3 l\u00e1mp\u00e1shoz \u00e9s \u00f6sv\u00e9ny\u00fcnk vil\u00e1goss\u00e1g\u00e1hoz?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 554.0,
+  "io_p50": 548.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 306.0
+ },
+ "POST /v2/search {\"q\": \"Hol hasonl\u00edtja a zsolt\u00e1ros Isten ig\u00e9j\u00e9t a l\u00e1bunk el\u0151tt vil\u00e1g\u00edt\u00f3 l\u00e1mp\u00e1shoz \u00e9s \u00f6sv\u00e9ny\u00fcnk vil\u00e1goss\u00e1g\u00e1hoz?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 422.0,
+  "io_p50": 416.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 105.0
+ },
+ "POST /v2/search {\"q\": \"Melyik vers sz\u00f3l arr\u00f3l, hogy a p\u00e9nz szerelme minden rossznak a gy\u00f6kere?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 666.0,
+  "io_p50": 661.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 338.0
+ },
+ "POST /v2/search {\"q\": \"Melyik vers sz\u00f3l arr\u00f3l, hogy a p\u00e9nz szerelme minden rossznak a gy\u00f6kere?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 421.0,
+  "io_p50": 418.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 166.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond J\u00e9zus a Hegyi besz\u00e9dben azokr\u00f3l, akik b\u00e9kess\u00e9get teremtenek?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 593.0,
+  "io_p50": 589.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 302.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond J\u00e9zus a Hegyi besz\u00e9dben azokr\u00f3l, akik b\u00e9kess\u00e9get teremtenek?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 397.0,
+  "io_p50": 393.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 133.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja a Szent\u00edr\u00e1s, hogy a teljes \u00cdr\u00e1s Istent\u0151l ihletett \u00e9s hasznos a tan\u00edt\u00e1sra \u00e9s fedd\u00e9sre?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 538.0,
+  "io_p50": 533.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 398.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja a Szent\u00edr\u00e1s, hogy a teljes \u00cdr\u00e1s Istent\u0151l ihletett \u00e9s hasznos a tan\u00edt\u00e1sra \u00e9s fedd\u00e9sre?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 644.0,
+  "io_p50": 640.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 276.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely biztat arra, hogy k\u00e9rjetek \u00e9s adatik nektek, keressetek \u00e9s tal\u00e1ltok, z\u00f6rgessetek \u00e9s megnyittatik?\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 597.0,
+  "io_p50": 590.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1034.0
+ },
+ "POST /v2/search {\"q\": \"Melyik igehely biztat arra, hogy k\u00e9rjetek \u00e9s adatik nektek, keressetek \u00e9s tal\u00e1ltok, z\u00f6rgessetek \u00e9s megnyittatik?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 397.0,
+  "io_p50": 390.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 658.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan tal\u00e1lhatok bels\u0151 b\u00e9kess\u00e9get, amikor tele vagyok f\u00e9lelemmel \u00e9s szorong\u00e1ssal?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 538.0,
+  "io_p50": 534.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 450.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan tal\u00e1lhatok bels\u0151 b\u00e9kess\u00e9get, amikor tele vagyok f\u00e9lelemmel \u00e9s szorong\u00e1ssal?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 537.0,
+  "io_p50": 533.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 460.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia arr\u00f3l, hogyan kell b\u00e1nnunk az ellens\u00e9geinkkel \u00e9s azokkal, akik \u00e1rtanak nek\u00fcnk?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 536.0,
+  "io_p50": 531.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 618.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia arr\u00f3l, hogyan kell b\u00e1nnunk az ellens\u00e9geinkkel \u00e9s azokkal, akik \u00e1rtanak nek\u00fcnk?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 437.0,
+  "io_p50": 433.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 468.0
+ },
+ "POST /v2/search {\"q\": \"Mi\u00e9rt engedi meg Isten a szenved\u00e9st \u00e9s a pr\u00f3b\u00e1kat a h\u00edv\u0151 ember \u00e9let\u00e9ben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 724.0,
+  "io_p50": 718.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 715.0
+ },
+ "POST /v2/search {\"q\": \"Mi\u00e9rt engedi meg Isten a szenved\u00e9st \u00e9s a pr\u00f3b\u00e1kat a h\u00edv\u0151 ember \u00e9let\u00e9ben?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 375.0,
+  "io_p50": 370.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 432.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan kell megbocs\u00e1tanunk azoknak, akik m\u00e9lyen megb\u00e1ntottak minket?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 466.0,
+  "io_p50": 461.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 233.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan kell megbocs\u00e1tanunk azoknak, akik m\u00e9lyen megb\u00e1ntottak minket?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 498.0,
+  "io_p50": 493.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 204.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Szent\u00edr\u00e1s a h\u00e1zass\u00e1gr\u00f3l, a h\u0171s\u00e9gr\u0151l \u00e9s a v\u00e1l\u00e1sr\u00f3l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 604.0,
+  "io_p50": 600.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 487.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Szent\u00edr\u00e1s a h\u00e1zass\u00e1gr\u00f3l, a h\u0171s\u00e9gr\u0151l \u00e9s a v\u00e1l\u00e1sr\u00f3l?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 411.0,
+  "io_p50": 405.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 424.0
+ },
+ "POST /v2/search {\"q\": \"Milyen \u00edg\u00e9retei vannak Istennek az \u00f6zvegyek, \u00e1rv\u00e1k \u00e9s v\u00e9dtelenek gondvisel\u00e9s\u00e9re?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 612.0,
+  "io_p50": 607.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 449.0
+ },
+ "POST /v2/search {\"q\": \"Milyen \u00edg\u00e9retei vannak Istennek az \u00f6zvegyek, \u00e1rv\u00e1k \u00e9s v\u00e9dtelenek gondvisel\u00e9s\u00e9re?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 378.0,
+  "io_p50": 374.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 216.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan gy\u0151zhetj\u00fck le a k\u00eds\u00e9rt\u00e9st \u00e9s a b\u0171nt a mindennapi \u00e9letben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 528.0,
+  "io_p50": 524.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 337.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan gy\u0151zhetj\u00fck le a k\u00eds\u00e9rt\u00e9st \u00e9s a b\u0171nt a mindennapi \u00e9letben?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 463.0,
+  "io_p50": 461.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 242.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia az al\u00e1zatoss\u00e1gr\u00f3l \u00e9s a b\u00fcszkes\u00e9g vesz\u00e9lyeir\u0151l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 529.0,
+  "io_p50": 526.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 100.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia az al\u00e1zatoss\u00e1gr\u00f3l \u00e9s a b\u00fcszkes\u00e9g vesz\u00e9lyeir\u0151l?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 611.0,
+  "io_p50": 607.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 273.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan im\u00e1dkozzunk helyesen, hogy Isten meghallgassa a k\u00f6ny\u00f6rg\u00e9s\u00fcnket?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 746.0,
+  "io_p50": 741.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 449.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan im\u00e1dkozzunk helyesen, hogy Isten meghallgassa a k\u00f6ny\u00f6rg\u00e9s\u00fcnket?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 458.0,
+  "io_p50": 454.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 356.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia a szeg\u00e9nyek seg\u00edt\u00e9s\u00e9r\u0151l \u00e9s az adakoz\u00e1sr\u00f3l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 513.0,
+  "io_p50": 510.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 255.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia a szeg\u00e9nyek seg\u00edt\u00e9s\u00e9r\u0151l \u00e9s az adakoz\u00e1sr\u00f3l?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 467.0,
+  "io_p50": 462.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 299.0
+ },
+ "POST /v2/search {\"q\": \"Mi t\u00f6rt\u00e9nik az emberrel a hal\u00e1l ut\u00e1n, \u00e9s mi a felt\u00e1mad\u00e1s rem\u00e9nys\u00e9ge?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 529.0,
+  "io_p50": 523.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 747.0
+ },
+ "POST /v2/search {\"q\": \"Mi t\u00f6rt\u00e9nik az emberrel a hal\u00e1l ut\u00e1n, \u00e9s mi a felt\u00e1mad\u00e1s rem\u00e9nys\u00e9ge?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 467.0,
+  "io_p50": 462.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 638.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Szent\u00edr\u00e1s a nyelv megf\u00e9kez\u00e9s\u00e9r\u0151l \u00e9s a besz\u00e9d\u00fcnk erej\u00e9r\u0151l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 577.0,
+  "io_p50": 573.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 615.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Szent\u00edr\u00e1s a nyelv megf\u00e9kez\u00e9s\u00e9r\u0151l \u00e9s a besz\u00e9d\u00fcnk erej\u00e9r\u0151l?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 504.0,
+  "io_p50": 499.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 460.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan viszonyuljunk a haraghoz \u00e9s az indulatok kezel\u00e9s\u00e9hez?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 563.0,
+  "io_p50": 560.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 292.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan viszonyuljunk a haraghoz \u00e9s az indulatok kezel\u00e9s\u00e9hez?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 496.0,
+  "io_p50": 492.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 257.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia a b\u00f6jt\u00f6l\u00e9s val\u00f3di c\u00e9lj\u00e1r\u00f3l \u00e9s lelk\u00fclet\u00e9r\u0151l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 497.0,
+  "io_p50": 492.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 291.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia a b\u00f6jt\u00f6l\u00e9s val\u00f3di c\u00e9lj\u00e1r\u00f3l \u00e9s lelk\u00fclet\u00e9r\u0151l?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 394.0,
+  "io_p50": 389.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 260.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan ismerhetj\u00fck fel Isten akarat\u00e1t \u00e9s vezet\u00e9s\u00e9t a d\u00f6nt\u00e9seinkben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 558.0,
+  "io_p50": 554.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 283.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan ismerhetj\u00fck fel Isten akarat\u00e1t \u00e9s vezet\u00e9s\u00e9t a d\u00f6nt\u00e9seinkben?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 428.0,
+  "io_p50": 423.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 276.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia a becs\u00fcletes munk\u00e1r\u00f3l \u00e9s a lustas\u00e1g elker\u00fcl\u00e9s\u00e9r\u0151l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 520.0,
+  "io_p50": 514.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 583.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia a becs\u00fcletes munk\u00e1r\u00f3l \u00e9s a lustas\u00e1g elker\u00fcl\u00e9s\u00e9r\u0151l?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 378.0,
+  "io_p50": 372.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 586.0
+ },
+ "POST /v2/search {\"q\": \"Milyen vigasztal\u00e1st ny\u00fajt Isten a gy\u00e1szol\u00f3knak \u00e9s az \u00f6sszet\u00f6rt sz\u00edv\u0171eknek?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 489.0,
+  "io_p50": 485.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 445.0
+ },
+ "POST /v2/search {\"q\": \"Milyen vigasztal\u00e1st ny\u00fajt Isten a gy\u00e1szol\u00f3knak \u00e9s az \u00f6sszet\u00f6rt sz\u00edv\u0171eknek?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 345.0,
+  "io_p50": 343.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 349.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Szent\u00edr\u00e1s a b\u0171nvall\u00e1sr\u00f3l \u00e9s Isten b\u0171nbocs\u00e1t\u00f3 kegyelm\u00e9r\u0151l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 483.0,
+  "io_p50": 480.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 564.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Szent\u00edr\u00e1s a b\u0171nvall\u00e1sr\u00f3l \u00e9s Isten b\u0171nbocs\u00e1t\u00f3 kegyelm\u00e9r\u0151l?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 439.0,
+  "io_p50": 435.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 272.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan \u00f3v a Biblia az irigys\u00e9gt\u0151l, f\u00e9lt\u00e9kenys\u00e9gt\u0151l \u00e9s m\u00e1sokkal val\u00f3 \u00f6sszehasonl\u00edtgat\u00e1st\u00f3l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 605.0,
+  "io_p50": 602.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 189.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan \u00f3v a Biblia az irigys\u00e9gt\u0151l, f\u00e9lt\u00e9kenys\u00e9gt\u0151l \u00e9s m\u00e1sokkal val\u00f3 \u00f6sszehasonl\u00edtgat\u00e1st\u00f3l?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 698.0,
+  "io_p50": 695.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 184.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia a megel\u00e9gedetts\u00e9gr\u0151l a kapzsis\u00e1ggal szemben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 552.0,
+  "io_p50": 548.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 569.0
+ },
+ "POST /v2/search {\"q\": \"Mit tan\u00edt a Biblia a megel\u00e9gedetts\u00e9gr\u0151l a kapzsis\u00e1ggal szemben?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 435.0,
+  "io_p50": 431.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 408.0
+ },
+ "POST /v2/search {\"q\": \"Milyen szerepe van a Szentl\u00e9leknek a h\u00edv\u0151 ember \u00e9let\u00e9ben \u00e9s meg\u00fajul\u00e1s\u00e1ban?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 566.0,
+  "io_p50": 560.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 395.0
+ },
+ "POST /v2/search {\"q\": \"Milyen szerepe van a Szentl\u00e9leknek a h\u00edv\u0151 ember \u00e9let\u00e9ben \u00e9s meg\u00fajul\u00e1s\u00e1ban?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 524.0,
+  "io_p50": 520.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 304.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia a r\u00e9szegs\u00e9gr\u0151l, a m\u00e9rt\u00e9kletess\u00e9gr\u0151l \u00e9s az \u00f6nuralomr\u00f3l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 490.0,
+  "io_p50": 488.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 169.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia a r\u00e9szegs\u00e9gr\u0151l, a m\u00e9rt\u00e9kletess\u00e9gr\u0151l \u00e9s az \u00f6nuralomr\u00f3l?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 391.0,
+  "io_p50": 388.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 105.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan tan\u00edt a Szent\u00edr\u00e1s a t\u00fcrelemr\u0151l \u00e9s a kitart\u00e1sr\u00f3l a neh\u00e9z id\u0151kben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 397.0,
+  "io_p50": 391.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 517.0
+ },
+ "POST /v2/search {\"q\": \"Hogyan tan\u00edt a Szent\u00edr\u00e1s a t\u00fcrelemr\u0151l \u00e9s a kitart\u00e1sr\u00f3l a neh\u00e9z id\u0151kben?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 485.0,
+  "io_p50": 481.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 223.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia az igazs\u00e1goss\u00e1gr\u00f3l \u00e9s a megveszteget\u00e9s tilalm\u00e1r\u00f3l a b\u00edr\u00e1skod\u00e1sban?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 527.0,
+  "io_p50": 522.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 682.0
+ },
+ "POST /v2/search {\"q\": \"Mit mond a Biblia az igazs\u00e1goss\u00e1gr\u00f3l \u00e9s a megveszteget\u00e9s tilalm\u00e1r\u00f3l a b\u00edr\u00e1skod\u00e1sban?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 374.0,
+  "io_p50": 369.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 407.0
+ },
+ "POST /v2/search {\"q\": \"Mit jelent J\u00e9zust k\u00f6vetni \u00e9s felvenni a kereszt\u00fcnket napr\u00f3l napra?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 407.0,
+  "io_p50": 402.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 289.0
+ },
+ "POST /v2/search {\"q\": \"Mit jelent J\u00e9zust k\u00f6vetni \u00e9s felvenni a kereszt\u00fcnket napr\u00f3l napra?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 325.0,
+  "io_p50": 320.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 224.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus tell his followers not to worry about tomorrow or what they will eat and wear?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 523.0,
+  "io_p50": 520.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 235.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus tell his followers not to worry about tomorrow or what they will eat and wear?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 398.0,
+  "io_p50": 393.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 244.0
+ },
+ "POST /v2/search {\"q\": \"Which verse says that God loved the world so much that He gave His one and only Son?\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 466.0,
+  "io_p50": 459.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 839.0
+ },
+ "POST /v2/search {\"q\": \"Which verse says that God loved the world so much that He gave His one and only Son?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 379.0,
+  "io_p50": 375.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 522.0
+ },
+ "POST /v2/search {\"q\": \"Where did Jesus teach the disciples the model prayer beginning with Our Father in heaven?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 532.0,
+  "io_p50": 528.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 154.0
+ },
+ "POST /v2/search {\"q\": \"Where did Jesus teach the disciples the model prayer beginning with Our Father in heaven?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 384.0,
+  "io_p50": 382.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 122.0
+ },
+ "POST /v2/search {\"q\": \"Which psalm declares that the Lord is my shepherd and leads me beside quiet waters?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 368.0,
+  "io_p50": 364.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 543.0
+ },
+ "POST /v2/search {\"q\": \"Which psalm declares that the Lord is my shepherd and leads me beside quiet waters?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 288.0,
+  "io_p50": 282.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 591.0
+ },
+ "POST /v2/search {\"q\": \"Where did Peter ask Jesus if he should forgive someone up to seven times?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 520.0,
+  "io_p50": 514.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 374.0
+ },
+ "POST /v2/search {\"q\": \"Where did Peter ask Jesus if he should forgive someone up to seven times?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 411.0,
+  "io_p50": 406.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 359.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul describe love as patient and kind, never envious or boastful?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 808.0,
+  "io_p50": 803.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 550.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul describe love as patient and kind, never envious or boastful?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 365.0,
+  "io_p50": 360.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 381.0
+ },
+ "POST /v2/search {\"q\": \"Which passage defines faith as confidence in what we hope for and evidence of unseen realities?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 402.0,
+  "io_p50": 399.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 374.0
+ },
+ "POST /v2/search {\"q\": \"Which passage defines faith as confidence in what we hope for and evidence of unseen realities?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 382.0,
+  "io_p50": 379.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 275.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that he can do everything through Christ who gives him strength?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 440.0,
+  "io_p50": 435.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 219.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that he can do everything through Christ who gives him strength?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 553.0,
+  "io_p50": 548.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 236.0
+ },
+ "POST /v2/search {\"q\": \"What did Jesus say when asked which commandment is the greatest in the Law?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 408.0,
+  "io_p50": 404.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 425.0
+ },
+ "POST /v2/search {\"q\": \"What did Jesus say when asked which commandment is the greatest in the Law?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 588.0,
+  "io_p50": 584.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 502.0
+ },
+ "POST /v2/search {\"q\": \"Where is the Great Commission telling the disciples to make disciples of all nations and baptize them?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 502.0,
+  "io_p50": 498.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 267.0
+ },
+ "POST /v2/search {\"q\": \"Where is the Great Commission telling the disciples to make disciples of all nations and baptize them?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 462.0,
+  "io_p50": 457.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 262.0
+ },
+ "POST /v2/search {\"q\": \"Which proverb says to rely completely on the Lord rather than leaning on your own intellect?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 435.0,
+  "io_p50": 429.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1291.0
+ },
+ "POST /v2/search {\"q\": \"Which proverb says to rely completely on the Lord rather than leaning on your own intellect?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 375.0,
+  "io_p50": 370.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 568.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul list the nine qualities that make up the fruit of the Spirit?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 501.0,
+  "io_p50": 497.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 248.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul list the nine qualities that make up the fruit of the Spirit?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 397.0,
+  "io_p50": 394.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 341.0
+ },
+ "POST /v2/search {\"q\": \"Where is the commandment to honor your father and mother so that your life may go well?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 453.0,
+  "io_p50": 449.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 140.0
+ },
+ "POST /v2/search {\"q\": \"Where is the commandment to honor your father and mother so that your life may go well?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 498.0,
+  "io_p50": 496.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 340.0
+ },
+ "POST /v2/search {\"q\": \"Which verse contrasts the payoff of sin being death with God's free gift of eternal life?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 409.0,
+  "io_p50": 404.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 603.0
+ },
+ "POST /v2/search {\"q\": \"Which verse contrasts the payoff of sin being death with God's free gift of eternal life?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 384.0,
+  "io_p50": 378.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 495.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus state that He is the way, the truth, and the life, and the only path to the Father?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 419.0,
+  "io_p50": 414.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 458.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus state that He is the way, the truth, and the life, and the only path to the Father?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 461.0,
+  "io_p50": 456.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 414.0
+ },
+ "POST /v2/search {\"q\": \"Which Old Testament prophet foretold that the ruler of Israel would come from Bethlehem?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 544.0,
+  "io_p50": 540.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 454.0
+ },
+ "POST /v2/search {\"q\": \"Which Old Testament prophet foretold that the ruler of Israel would come from Bethlehem?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 364.0,
+  "io_p50": 360.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 181.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah prophesy that the suffering servant was wounded for our rebellions and healed us by his wounds?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 373.0,
+  "io_p50": 370.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 323.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah prophesy that the suffering servant was wounded for our rebellions and healed us by his wounds?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 354.0,
+  "io_p50": 350.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 297.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul urge believers not to be anxious about anything, but to bring every request to God with thanksgiving?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 372.0,
+  "io_p50": 369.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 298.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul urge believers not to be anxious about anything, but to bring every request to God with thanksgiving?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 470.0,
+  "io_p50": 466.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 294.0
+ },
+ "POST /v2/search {\"q\": \"Which verse promises that God causes everything to work together for good for those who love Him?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 634.0,
+  "io_p50": 628.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 664.0
+ },
+ "POST /v2/search {\"q\": \"Which verse promises that God causes everything to work together for good for those who love Him?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 445.0,
+  "io_p50": 440.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 376.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul teach that salvation comes by grace through faith and not by human effort so no one can brag?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 408.0,
+  "io_p50": 402.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 460.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul teach that salvation comes by grace through faith and not by human effort so no one can brag?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 374.0,
+  "io_p50": 369.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 301.0
+ },
+ "POST /v2/search {\"q\": \"Which psalm compares God's word to a lamp guiding my steps and a light on my path?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 440.0,
+  "io_p50": 438.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1129.0
+ },
+ "POST /v2/search {\"q\": \"Which psalm compares God's word to a lamp guiding my steps and a light on my path?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 353.0,
+  "io_p50": 349.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1119.0
+ },
+ "POST /v2/search {\"q\": \"Where does the New Testament warn that the love of money is the root of all kinds of evil?\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 401.0,
+  "io_p50": 394.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 253.0
+ },
+ "POST /v2/search {\"q\": \"Where does the New Testament warn that the love of money is the root of all kinds of evil?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 382.0,
+  "io_p50": 376.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 145.0
+ },
+ "POST /v2/search {\"q\": \"In the Beatitudes, which verse blesses those who work for peace as children of God?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 426.0,
+  "io_p50": 423.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 95.0
+ },
+ "POST /v2/search {\"q\": \"In the Beatitudes, which verse blesses those who work for peace as children of God?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 453.0,
+  "io_p50": 450.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 125.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that all Scripture is breathed out by God and useful for teaching and correction?\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 417.0,
+  "io_p50": 416.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 197.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that all Scripture is breathed out by God and useful for teaching and correction?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 375.0,
+  "io_p50": 372.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 285.0
+ },
+ "POST /v2/search {\"q\": \"Where did Jesus say to keep asking, seeking, and knocking so the door will be opened?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 419.0,
+  "io_p50": 415.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 417.0
+ },
+ "POST /v2/search {\"q\": \"Where did Jesus say to keep asking, seeking, and knocking so the door will be opened?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 471.0,
+  "io_p50": 468.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 361.0
+ },
+ "POST /v2/search {\"q\": \"How can I find inner peace when my mind is overwhelmed by fear and anxiety?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 712.0,
+  "io_p50": 707.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 579.0
+ },
+ "POST /v2/search {\"q\": \"How can I find inner peace when my mind is overwhelmed by fear and anxiety?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 474.0,
+  "io_p50": 467.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 512.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible teach about how to treat our enemies and people who mistreat us?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 409.0,
+  "io_p50": 404.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 401.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible teach about how to treat our enemies and people who mistreat us?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 390.0,
+  "io_p50": 388.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 215.0
+ },
+ "POST /v2/search {\"q\": \"Why does God allow believers to go through suffering, hardship, and testing?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 386.0,
+  "io_p50": 380.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 613.0
+ },
+ "POST /v2/search {\"q\": \"Why does God allow believers to go through suffering, hardship, and testing?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 688.0,
+  "io_p50": 683.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 462.0
+ },
+ "POST /v2/search {\"q\": \"How should I forgive someone who hurt me deeply when I struggle to let go of resentment?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 411.0,
+  "io_p50": 405.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 942.0
+ },
+ "POST /v2/search {\"q\": \"How should I forgive someone who hurt me deeply when I struggle to let go of resentment?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 376.0,
+  "io_p50": 370.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1108.0
+ },
+ "POST /v2/search {\"q\": \"What does Scripture say about marriage faithfulness and divorce?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 405.0,
+  "io_p50": 399.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 478.0
+ },
+ "POST /v2/search {\"q\": \"What does Scripture say about marriage faithfulness and divorce?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 570.0,
+  "io_p50": 565.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 290.0
+ },
+ "POST /v2/search {\"q\": \"How does God care for orphans, widows, and vulnerable people in society?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 544.0,
+  "io_p50": 539.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 557.0
+ },
+ "POST /v2/search {\"q\": \"How does God care for orphans, widows, and vulnerable people in society?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 437.0,
+  "io_p50": 434.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 501.0
+ },
+ "POST /v2/search {\"q\": \"How can a Christian resist temptation and overcome habitual sin?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 631.0,
+  "io_p50": 627.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 505.0
+ },
+ "POST /v2/search {\"q\": \"How can a Christian resist temptation and overcome habitual sin?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 416.0,
+  "io_p50": 412.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 260.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible warn about arrogance and pride versus living humbly?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 433.0,
+  "io_p50": 428.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 261.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible warn about arrogance and pride versus living humbly?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 390.0,
+  "io_p50": 388.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 251.0
+ },
+ "POST /v2/search {\"q\": \"How should we pray so that God hears and answers our prayers?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 499.0,
+  "io_p50": 494.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 493.0
+ },
+ "POST /v2/search {\"q\": \"How should we pray so that God hears and answers our prayers?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 496.0,
+  "io_p50": 491.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 380.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible teach about generosity and helping the poor and needy?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 389.0,
+  "io_p50": 385.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 406.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible teach about generosity and helping the poor and needy?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 394.0,
+  "io_p50": 388.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 432.0
+ },
+ "POST /v2/search {\"q\": \"What happens after death and what is the Christian hope of bodily resurrection?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 476.0,
+  "io_p50": 471.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 515.0
+ },
+ "POST /v2/search {\"q\": \"What happens after death and what is the Christian hope of bodily resurrection?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 406.0,
+  "io_p50": 402.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 402.0
+ },
+ "POST /v2/search {\"q\": \"What does Scripture say about controlling our tongue and the power of our words?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 431.0,
+  "io_p50": 428.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 252.0
+ },
+ "POST /v2/search {\"q\": \"What does Scripture say about controlling our tongue and the power of our words?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 407.0,
+  "io_p50": 403.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 232.0
+ },
+ "POST /v2/search {\"q\": \"How does the Bible advise dealing with anger and a quick temper?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 402.0,
+  "io_p50": 398.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 287.0
+ },
+ "POST /v2/search {\"q\": \"How does the Bible advise dealing with anger and a quick temper?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 438.0,
+  "io_p50": 434.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 252.0
+ },
+ "POST /v2/search {\"q\": \"What is the true purpose of fasting according to the prophets and Jesus?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 622.0,
+  "io_p50": 617.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 403.0
+ },
+ "POST /v2/search {\"q\": \"What is the true purpose of fasting according to the prophets and Jesus?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 465.0,
+  "io_p50": 461.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 303.0
+ },
+ "POST /v2/search {\"q\": \"How can I discern God's will and guidance when making major life decisions?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 407.0,
+  "io_p50": 404.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 499.0
+ },
+ "POST /v2/search {\"q\": \"How can I discern God's will and guidance when making major life decisions?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 461.0,
+  "io_p50": 458.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 636.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible say about working diligently versus laziness?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 404.0,
+  "io_p50": 400.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 695.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible say about working diligently versus laziness?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 398.0,
+  "io_p50": 394.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 447.0
+ },
+ "POST /v2/search {\"q\": \"Where can someone who is grieving or heartbroken find comfort in Scripture?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 389.0,
+  "io_p50": 384.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 315.0
+ },
+ "POST /v2/search {\"q\": \"Where can someone who is grieving or heartbroken find comfort in Scripture?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 357.0,
+  "io_p50": 353.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 213.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible teach about confessing our sins and receiving forgiveness from God?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 418.0,
+  "io_p50": 413.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 456.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible teach about confessing our sins and receiving forgiveness from God?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 464.0,
+  "io_p50": 461.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 189.0
+ },
+ "POST /v2/search {\"q\": \"What does Scripture say about overcoming jealousy, envy, and comparing ourselves to others?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 373.0,
+  "io_p50": 367.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 336.0
+ },
+ "POST /v2/search {\"q\": \"What does Scripture say about overcoming jealousy, envy, and comparing ourselves to others?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 302.0,
+  "io_p50": 297.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 257.0
+ },
+ "POST /v2/search {\"q\": \"How can we learn contentment instead of chasing wealth and possessions?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 378.0,
+  "io_p50": 375.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 910.0
+ },
+ "POST /v2/search {\"q\": \"How can we learn contentment instead of chasing wealth and possessions?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 470.0,
+  "io_p50": 464.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 751.0
+ },
+ "POST /v2/search {\"q\": \"What is the role of the Holy Spirit in guiding and transforming believers?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 475.0,
+  "io_p50": 471.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 134.0
+ },
+ "POST /v2/search {\"q\": \"What is the role of the Holy Spirit in guiding and transforming believers?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 356.0,
+  "io_p50": 352.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 254.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible say about drunkenness, sobriety, and self-control?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 654.0,
+  "io_p50": 652.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 303.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible say about drunkenness, sobriety, and self-control?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 497.0,
+  "io_p50": 493.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 164.0
+ },
+ "POST /v2/search {\"q\": \"How does Scripture encourage patience and perseverance during long waits?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 544.0,
+  "io_p50": 539.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 305.0
+ },
+ "POST /v2/search {\"q\": \"How does Scripture encourage patience and perseverance during long waits?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 418.0,
+  "io_p50": 414.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 202.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible command regarding fair justice and refusing bribes?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 438.0,
+  "io_p50": 434.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 236.0
+ },
+ "POST /v2/search {\"q\": \"What does the Bible command regarding fair justice and refusing bribes?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 457.0,
+  "io_p50": 452.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 162.0
+ },
+ "POST /v2/search {\"q\": \"What does it mean to deny yourself, take up your cross, and follow Jesus?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 491.0,
+  "io_p50": 487.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 374.0
+ },
+ "POST /v2/search {\"q\": \"What does it mean to deny yourself, take up your cross, and follow Jesus?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 400.0,
+  "io_p50": 397.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 168.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy boldogok a szeg\u00e9nyek, mert \u00f6v\u00e9k Isten orsz\u00e1ga?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 579.0,
+  "io_p50": 577.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 159.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy boldogok a szeg\u00e9nyek, mert \u00f6v\u00e9k Isten orsz\u00e1ga?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 402.0,
+  "io_p50": 397.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 205.0
+ },
+ "POST /v2/search {\"q\": \"Melyik p\u00e9ld\u00e1zat hasonl\u00edtja Isten orsz\u00e1g\u00e1t egy apr\u00f3 magb\u00f3l nagy n\u00f6v\u00e9nny\u00e9 n\u0151tt n\u00f6v\u00e9nyhez?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 461.0,
+  "io_p50": 458.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 433.0
+ },
+ "POST /v2/search {\"q\": \"Melyik p\u00e9ld\u00e1zat hasonl\u00edtja Isten orsz\u00e1g\u00e1t egy apr\u00f3 magb\u00f3l nagy n\u00f6v\u00e9nny\u00e9 n\u0151tt n\u00f6v\u00e9nyhez?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 314.0,
+  "io_p50": 309.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 148.0
+ },
+ "POST /v2/search {\"q\": \"Hol tan\u00edtja J\u00e9zus, hogy ne \u00edt\u00e9lkezz\u00fcnk, mert amilyen m\u00e9rt\u00e9kkel m\u00e9r\u00fcnk, \u00fagy m\u00e9rnek nek\u00fcnk?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 518.0,
+  "io_p50": 512.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 531.0
+ },
+ "POST /v2/search {\"q\": \"Hol tan\u00edtja J\u00e9zus, hogy ne \u00edt\u00e9lkezz\u00fcnk, mert amilyen m\u00e9rt\u00e9kkel m\u00e9r\u00fcnk, \u00fagy m\u00e9rnek nek\u00fcnk?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 569.0,
+  "io_p50": 564.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 616.0
+ },
+ "POST /v2/search {\"q\": \"Hol besz\u00e9l J\u00e9zus arr\u00f3l, hogy a m\u00e1sik szem\u00e9ben \u00e9szrevessz\u00fck a kis sz\u00e1lk\u00e1t, a saj\u00e1tunkban a gerend\u00e1t nem?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 518.0,
+  "io_p50": 514.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 410.0
+ },
+ "POST /v2/search {\"q\": \"Hol besz\u00e9l J\u00e9zus arr\u00f3l, hogy a m\u00e1sik szem\u00e9ben \u00e9szrevessz\u00fck a kis sz\u00e1lk\u00e1t, a saj\u00e1tunkban a gerend\u00e1t nem?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 401.0,
+  "io_p50": 396.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 246.0
+ },
+ "POST /v2/search {\"q\": \"Melyik p\u00e9ld\u00e1zat sz\u00f3l arr\u00f3l, aki szikl\u00e1ra, \u00e9s arr\u00f3l, aki fundamentum n\u00e9lk\u00fcl \u00e9p\u00edt h\u00e1zat?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 576.0,
+  "io_p50": 572.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 240.0
+ },
+ "POST /v2/search {\"q\": \"Melyik p\u00e9ld\u00e1zat sz\u00f3l arr\u00f3l, aki szikl\u00e1ra, \u00e9s arr\u00f3l, aki fundamentum n\u00e9lk\u00fcl \u00e9p\u00edt h\u00e1zat?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 466.0,
+  "io_p50": 461.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 140.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja el J\u00e9zus a p\u00e9ld\u00e1zatot a p\u00e1sztorr\u00f3l, aki otthagyja a kilencvenkilencet, hogy megkeresse az egy elveszett juhot?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 523.0,
+  "io_p50": 519.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 356.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja el J\u00e9zus a p\u00e9ld\u00e1zatot a p\u00e1sztorr\u00f3l, aki otthagyja a kilencvenkilencet, hogy megkeresse az egy elveszett juhot?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 397.0,
+  "io_p50": 394.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 327.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy k\u00f6nnyebb a tev\u00e9nek \u00e1tmenni a t\u0171 fok\u00e1n, mint a gazdagnak bejutni Isten orsz\u00e1g\u00e1ba?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 432.0,
+  "io_p50": 428.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 550.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy k\u00f6nnyebb a tev\u00e9nek \u00e1tmenni a t\u0171 fok\u00e1n, mint a gazdagnak bejutni Isten orsz\u00e1g\u00e1ba?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 626.0,
+  "io_p50": 620.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 516.0
+ },
+ "POST /v2/search {\"q\": \"Hol v\u00e1laszol J\u00e9zus az ad\u00f3fizet\u00e9sr\u0151l sz\u00f3l\u00f3 k\u00e9rd\u00e9sre, hogy adjuk meg a cs\u00e1sz\u00e1rnak, ami a cs\u00e1sz\u00e1r\u00e9?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 437.0,
+  "io_p50": 431.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 388.0
+ },
+ "POST /v2/search {\"q\": \"Hol v\u00e1laszol J\u00e9zus az ad\u00f3fizet\u00e9sr\u0151l sz\u00f3l\u00f3 k\u00e9rd\u00e9sre, hogy adjuk meg a cs\u00e1sz\u00e1rnak, ami a cs\u00e1sz\u00e1r\u00e9?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 365.0,
+  "io_p50": 362.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 346.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3, hogy J\u00e9zus az utols\u00f3 vacsor\u00e1n megt\u00f6rte a kenyeret \u00e9s azt mondta: ez az \u00e9n testem?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 419.0,
+  "io_p50": 416.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 454.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3, hogy J\u00e9zus az utols\u00f3 vacsor\u00e1n megt\u00f6rte a kenyeret \u00e9s azt mondta: ez az \u00e9n testem?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 450.0,
+  "io_p50": 446.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 472.0
+ },
+ "POST /v2/search {\"q\": \"Hol fogalmazza meg J\u00e9zus az aranyszab\u00e1lyt, hogy \u00fagy b\u00e1njunk m\u00e1sokkal, ahogy szeretn\u00e9nk, hogy vel\u00fcnk b\u00e1njanak?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 439.0,
+  "io_p50": 436.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 505.0
+ },
+ "POST /v2/search {\"q\": \"Hol fogalmazza meg J\u00e9zus az aranyszab\u00e1lyt, hogy \u00fagy b\u00e1njunk m\u00e1sokkal, ahogy szeretn\u00e9nk, hogy vel\u00fcnk b\u00e1njanak?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 430.0,
+  "io_p50": 426.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 407.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy aki meg akarja menteni az \u00e9let\u00e9t, elvesz\u00edti, aki pedig elvesz\u00edti \u00e9rte, megtal\u00e1lja?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 408.0,
+  "io_p50": 405.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 292.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus, hogy aki meg akarja menteni az \u00e9let\u00e9t, elvesz\u00edti, aki pedig elvesz\u00edti \u00e9rte, megtal\u00e1lja?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 484.0,
+  "io_p50": 479.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 221.0
+ },
+ "POST /v2/search {\"q\": \"Hol tan\u00edtja J\u00e9zus, hogy a must\u00e1rmagnyi hit is el\u00e9g ahhoz, hogy hegyet vagy f\u00e1t parancssz\u00f3val elmozd\u00edtson?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 476.0,
+  "io_p50": 471.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 166.0
+ },
+ "POST /v2/search {\"q\": \"Hol tan\u00edtja J\u00e9zus, hogy a must\u00e1rmagnyi hit is el\u00e9g ahhoz, hogy hegyet vagy f\u00e1t parancssz\u00f3val elmozd\u00edtson?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 415.0,
+  "io_p50": 411.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 247.0
+ },
+ "POST /v2/search {\"q\": \"Hol hivatkozik P\u00e1l arra, hogy \u00c1brah\u00e1m hitt Istennek, \u00e9s ez igazs\u00e1gul tulajdon\u00edttatott neki?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 456.0,
+  "io_p50": 452.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 601.0
+ },
+ "POST /v2/search {\"q\": \"Hol hivatkozik P\u00e1l arra, hogy \u00c1brah\u00e1m hitt Istennek, \u00e9s ez igazs\u00e1gul tulajdon\u00edttatott neki?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 374.0,
+  "io_p50": 370.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 677.0
+ },
+ "POST /v2/search {\"q\": \"Melyik \u00f3sz\u00f6vets\u00e9gi pr\u00f3f\u00e9ta mondja, hogy az igaz ember hitb\u0151l \u00e9l, \u00e9s hol id\u00e9zi ezt P\u00e1l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 419.0,
+  "io_p50": 414.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 231.0
+ },
+ "POST /v2/search {\"q\": \"Melyik \u00f3sz\u00f6vets\u00e9gi pr\u00f3f\u00e9ta mondja, hogy az igaz ember hitb\u0151l \u00e9l, \u00e9s hol id\u00e9zi ezt P\u00e1l?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 367.0,
+  "io_p50": 362.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 224.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00e1ll\u00edtja szembe P\u00e1l \u00c1d\u00e1mot \u00e9s Krisztust, az els\u0151 \u00e9s az utols\u00f3 \u00c1d\u00e1mot?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 503.0,
+  "io_p50": 498.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 425.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00e1ll\u00edtja szembe P\u00e1l \u00c1d\u00e1mot \u00e9s Krisztust, az els\u0151 \u00e9s az utols\u00f3 \u00c1d\u00e1mot?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 455.0,
+  "io_p50": 450.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 262.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy Izrael a puszt\u00e1ban a szikl\u00e1b\u00f3l ivott, \u00e9s az a szikla Krisztus volt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 631.0,
+  "io_p50": 629.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 413.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy Izrael a puszt\u00e1ban a szikl\u00e1b\u00f3l ivott, \u00e9s az a szikla Krisztus volt?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 350.0,
+  "io_p50": 346.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 426.0
+ },
+ "POST /v2/search {\"q\": \"Hol besz\u00e9l P\u00e1l M\u00f3zes arc\u00e1t eltakar\u00f3 leplr\u0151l, \u00e9s hol olvashat\u00f3 ez a M\u00f3zes k\u00f6nyveiben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 580.0,
+  "io_p50": 574.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 1022.0
+ },
+ "POST /v2/search {\"q\": \"Hol besz\u00e9l P\u00e1l M\u00f3zes arc\u00e1t eltakar\u00f3 leplr\u0151l, \u00e9s hol olvashat\u00f3 ez a M\u00f3zes k\u00f6nyveiben?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 425.0,
+  "io_p50": 420.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 443.0
+ },
+ "POST /v2/search {\"q\": \"Hol id\u00e9zi P\u00e1l a t\u00f6rv\u00e9nyt, hogy ne k\u00f6sd be a nyomtat\u00f3 \u00f6k\u00f6r sz\u00e1j\u00e1t?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 527.0,
+  "io_p50": 522.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 286.0
+ },
+ "POST /v2/search {\"q\": \"Hol id\u00e9zi P\u00e1l a t\u00f6rv\u00e9nyt, hogy ne k\u00f6sd be a nyomtat\u00f3 \u00f6k\u00f6r sz\u00e1j\u00e1t?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 758.0,
+  "io_p50": 753.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 271.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy J\u00e1k\u00f3bot szerette Isten, \u00c9zsaut pedig nem, \u00e9s honnan veszi ezt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 462.0,
+  "io_p50": 458.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 288.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy J\u00e1k\u00f3bot szerette Isten, \u00c9zsaut pedig nem, \u00e9s honnan veszi ezt?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 392.0,
+  "io_p50": 388.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 182.0
+ },
+ "POST /v2/search {\"q\": \"Hol hivatkozik P\u00e1l Ill\u00e9sre \u00e9s a h\u00e9tezer emberre, akik nem hajoltak meg Ba\u00e1l el\u0151tt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 672.0,
+  "io_p50": 668.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 551.0
+ },
+ "POST /v2/search {\"q\": \"Hol hivatkozik P\u00e1l Ill\u00e9sre \u00e9s a h\u00e9tezer emberre, akik nem hajoltak meg Ba\u00e1l el\u0151tt?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 430.0,
+  "io_p50": 423.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 496.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy nincs egy igaz sem, \u00e9s melyik zsolt\u00e1rb\u00f3l id\u00e9zi?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 415.0,
+  "io_p50": 411.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 387.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy nincs egy igaz sem, \u00e9s melyik zsolt\u00e1rb\u00f3l id\u00e9zi?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 680.0,
+  "io_p50": 677.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 358.0
+ },
+ "POST /v2/search {\"q\": \"Hol id\u00e9zi P\u00e1l, hogy milyen sz\u00e9pek az \u00f6r\u00f6mh\u00edrt hirdet\u0151k l\u00e1bai?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 544.0,
+  "io_p50": 541.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 358.0
+ },
+ "POST /v2/search {\"q\": \"Hol id\u00e9zi P\u00e1l, hogy milyen sz\u00e9pek az \u00f6r\u00f6mh\u00edrt hirdet\u0151k l\u00e1bai?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 535.0,
+  "io_p50": 532.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 330.0
+ },
+ "POST /v2/search {\"q\": \"Hol hozza fel J\u00e9zus p\u00e9ldak\u00e9nt, hogy D\u00e1vid megette a szent kenyeret, amikor \u00e9hes volt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 455.0,
+  "io_p50": 452.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 148.0
+ },
+ "POST /v2/search {\"q\": \"Hol hozza fel J\u00e9zus p\u00e9ldak\u00e9nt, hogy D\u00e1vid megette a szent kenyeret, amikor \u00e9hes volt?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 491.0,
+  "io_p50": 489.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 237.0
+ },
+ "POST /v2/search {\"q\": \"Hol k\u00e9rdezi J\u00e9zus, hogyan lehet a Messi\u00e1s D\u00e1vid fia, ha D\u00e1vid Ur\u00e1nak nevezi?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 632.0,
+  "io_p50": 629.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 259.0
+ },
+ "POST /v2/search {\"q\": \"Hol k\u00e9rdezi J\u00e9zus, hogyan lehet a Messi\u00e1s D\u00e1vid fia, ha D\u00e1vid Ur\u00e1nak nevezi?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 698.0,
+  "io_p50": 693.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 334.0
+ },
+ "POST /v2/search {\"q\": \"Hol sz\u00f3l\u00edtj\u00e1k J\u00e9zust D\u00e1vid Fi\u00e1nak a vakok, akik gy\u00f3gyul\u00e1st k\u00e9rnek t\u0151le?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 489.0,
+  "io_p50": 486.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 387.0
+ },
+ "POST /v2/search {\"q\": \"Hol sz\u00f3l\u00edtj\u00e1k J\u00e9zust D\u00e1vid Fi\u00e1nak a vakok, akik gy\u00f3gyul\u00e1st k\u00e9rnek t\u0151le?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 470.0,
+  "io_p50": 465.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 253.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus mag\u00e1r\u00f3l, hogy \u0151 D\u00e1vid gy\u00f6kere \u00e9s sarja?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 420.0,
+  "io_p50": 418.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 445.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja J\u00e9zus mag\u00e1r\u00f3l, hogy \u0151 D\u00e1vid gy\u00f6kere \u00e9s sarja?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 880.0,
+  "io_p50": 876.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 292.0
+ },
+ "POST /v2/search {\"q\": \"Hol id\u00e9zi P\u00e1l D\u00e1vidot arr\u00f3l, hogy boldog az, akinek b\u0171nei meg vannak bocs\u00e1tva?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 502.0,
+  "io_p50": 497.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 695.0
+ },
+ "POST /v2/search {\"q\": \"Hol id\u00e9zi P\u00e1l D\u00e1vidot arr\u00f3l, hogy boldog az, akinek b\u0171nei meg vannak bocs\u00e1tva?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 372.0,
+  "io_p50": 366.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 671.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy J\u00e9zus test szerint D\u00e1vid ut\u00f3dai k\u00f6z\u00fcl sz\u00e1rmazik?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 436.0,
+  "io_p50": 433.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 124.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja P\u00e1l, hogy J\u00e9zus test szerint D\u00e1vid ut\u00f3dai k\u00f6z\u00fcl sz\u00e1rmazik?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 524.0,
+  "io_p50": 520.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 403.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus call the poor blessed because the kingdom belongs to them?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 418.0,
+  "io_p50": 414.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 95.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus call the poor blessed because the kingdom belongs to them?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 396.0,
+  "io_p50": 393.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 103.0
+ },
+ "POST /v2/search {\"q\": \"Which parable compares the kingdom to a tiny seed that grows into a large plant?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 412.0,
+  "io_p50": 410.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 450.0
+ },
+ "POST /v2/search {\"q\": \"Which parable compares the kingdom to a tiny seed that grows into a large plant?\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 364.0,
+  "io_p50": 363.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 138.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus say not to judge, because the measure we use will be used on us?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 782.0,
+  "io_p50": 779.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 358.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus say not to judge, because the measure we use will be used on us?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 502.0,
+  "io_p50": 498.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 223.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus talk about seeing a small speck in another's eye but not the beam in our own?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 412.0,
+  "io_p50": 407.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 766.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus talk about seeing a small speck in another's eye but not the beam in our own?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 480.0,
+  "io_p50": 477.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 541.0
+ },
+ "POST /v2/search {\"q\": \"Which parable contrasts a house built on rock with one built without a solid foundation?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 412.0,
+  "io_p50": 409.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 274.0
+ },
+ "POST /v2/search {\"q\": \"Which parable contrasts a house built on rock with one built without a solid foundation?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 352.0,
+  "io_p50": 350.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 257.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus tell of the shepherd who leaves the ninety-nine to find one lost sheep?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 521.0,
+  "io_p50": 516.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 201.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus tell of the shepherd who leaves the ninety-nine to find one lost sheep?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 405.0,
+  "io_p50": 400.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 315.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus say a camel passes through a needle's eye more easily than a rich man enters the kingdom?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 412.0,
+  "io_p50": 406.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 542.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus say a camel passes through a needle's eye more easily than a rich man enters the kingdom?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 353.0,
+  "io_p50": 349.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 629.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus answer the tax question by saying to give Caesar what belongs to Caesar?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 613.0,
+  "io_p50": 609.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 339.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus answer the tax question by saying to give Caesar what belongs to Caesar?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 376.0,
+  "io_p50": 370.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 367.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus break bread at the Last Supper and say: this is my body?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 438.0,
+  "io_p50": 435.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 581.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus break bread at the Last Supper and say: this is my body?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 353.0,
+  "io_p50": 349.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 384.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus state the golden rule of treating others as we want to be treated?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 561.0,
+  "io_p50": 556.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 412.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus state the golden rule of treating others as we want to be treated?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 498.0,
+  "io_p50": 495.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 238.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus say that whoever tries to save his life will lose it, and whoever loses it for Him will find it?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 398.0,
+  "io_p50": 393.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 436.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus say that whoever tries to save his life will lose it, and whoever loses it for Him will find it?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 395.0,
+  "io_p50": 391.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 221.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus teach that faith as small as a mustard seed can move a mountain or a tree by command?\", \"lang\": \"hu\"}": {
+  "compute_p50": 17.0,
+  "compute_p95": 17.0,
+  "compute_max": 17.0,
+  "total_p50": 504.0,
+  "io_p50": 487.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 162.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus teach that faith as small as a mustard seed can move a mountain or a tree by command?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 390.0,
+  "io_p50": 387.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 110.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul cite Abraham believing God and it being credited to him as righteousness?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 649.0,
+  "io_p50": 647.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 635.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul cite Abraham believing God and it being credited to him as righteousness?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 639.0,
+  "io_p50": 634.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 619.0
+ },
+ "POST /v2/search {\"q\": \"Which prophet says the righteous will live by faith, and where does Paul quote it?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 425.0,
+  "io_p50": 422.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 385.0
+ },
+ "POST /v2/search {\"q\": \"Which prophet says the righteous will live by faith, and where does Paul quote it?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 472.0,
+  "io_p50": 468.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 469.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul contrast Adam and Christ, the first and the last Adam?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 453.0,
+  "io_p50": 450.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 511.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul contrast Adam and Christ, the first and the last Adam?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 434.0,
+  "io_p50": 429.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 397.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul say Israel drank from the rock in the wilderness and the rock was Christ?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 697.0,
+  "io_p50": 692.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 501.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul say Israel drank from the rock in the wilderness and the rock was Christ?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 575.0,
+  "io_p50": 571.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 379.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul talk about the veil over Moses' face, and where is the original story?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 580.0,
+  "io_p50": 576.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 356.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul talk about the veil over Moses' face, and where is the original story?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 397.0,
+  "io_p50": 394.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 483.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul quote the law about not muzzling the ox that treads out the grain?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 406.0,
+  "io_p50": 401.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 292.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul quote the law about not muzzling the ox that treads out the grain?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 475.0,
+  "io_p50": 471.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 373.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that God loved Jacob but hated Esau, and where does he take it from?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 481.0,
+  "io_p50": 477.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 813.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that God loved Jacob but hated Esau, and where does he take it from?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 420.0,
+  "io_p50": 416.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 387.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul refer to Elijah and the seven thousand who did not bow to Baal?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 433.0,
+  "io_p50": 430.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 468.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul refer to Elijah and the seven thousand who did not bow to Baal?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 460.0,
+  "io_p50": 456.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 289.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that no one is righteous, not even one, and which psalm is he quoting?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 476.0,
+  "io_p50": 473.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 146.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul write that no one is righteous, not even one, and which psalm is he quoting?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 401.0,
+  "io_p50": 397.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 215.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul quote how beautiful are the feet of those who bring good news?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 462.0,
+  "io_p50": 459.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 209.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul quote how beautiful are the feet of those who bring good news?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 416.0,
+  "io_p50": 412.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 202.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus use the example of David eating the consecrated bread when he was hungry?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 416.0,
+  "io_p50": 413.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 299.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus use the example of David eating the consecrated bread when he was hungry?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 371.0,
+  "io_p50": 368.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 267.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus ask how the Messiah can be David's son if David calls him Lord?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 364.0,
+  "io_p50": 359.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 288.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus ask how the Messiah can be David's son if David calls him Lord?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 451.0,
+  "io_p50": 447.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 252.0
+ },
+ "POST /v2/search {\"q\": \"Where do blind men call Jesus Son of David when asking to be healed?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 380.0,
+  "io_p50": 377.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 379.0
+ },
+ "POST /v2/search {\"q\": \"Where do blind men call Jesus Son of David when asking to be healed?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 369.0,
+  "io_p50": 366.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 467.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus call himself the root and offspring of David?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 469.0,
+  "io_p50": 466.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 312.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jesus call himself the root and offspring of David?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 373.0,
+  "io_p50": 369.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 398.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul quote David on the blessedness of the one whose sins are forgiven?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 332.0,
+  "io_p50": 327.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 449.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul quote David on the blessedness of the one whose sins are forgiven?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 363.0,
+  "io_p50": 359.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 361.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul say Jesus descended from David according to the flesh?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 461.0,
+  "io_p50": 458.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 233.0
+ },
+ "POST /v2/search {\"q\": \"Where does Paul say Jesus descended from David according to the flesh?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 401.0,
+  "io_p50": 397.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 243.0
+ },
+ "POST /v2/search {\"q\": \"Hol j\u00f6vend\u00f6li meg \u00c9zsai\u00e1s, hogy a sz\u0171z fi\u00fat sz\u00fcl, akit Imm\u00e1nuelnek neveznek, \u00e9s hol id\u00e9zi ezt M\u00e1t\u00e9?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 450.0,
+  "io_p50": 446.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 656.0
+ },
+ "POST /v2/search {\"q\": \"Hol j\u00f6vend\u00f6li meg \u00c9zsai\u00e1s, hogy a sz\u0171z fi\u00fat sz\u00fcl, akit Imm\u00e1nuelnek neveznek, \u00e9s hol id\u00e9zi ezt M\u00e1t\u00e9?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 397.0,
+  "io_p50": 392.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 601.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9ri \u00c9zsai\u00e1s a gyermeket, akit Csod\u00e1latos Tan\u00e1csosnak, Er\u0151s Istennek \u00e9s B\u00e9kess\u00e9g Fejedelm\u00e9nek h\u00edvnak?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 527.0,
+  "io_p50": 523.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 509.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9ri \u00c9zsai\u00e1s a gyermeket, akit Csod\u00e1latos Tan\u00e1csosnak, Er\u0151s Istennek \u00e9s B\u00e9kess\u00e9g Fejedelm\u00e9nek h\u00edvnak?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 385.0,
+  "io_p50": 382.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 200.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9ri Jeremi\u00e1s az \u00faj sz\u00f6vets\u00e9get, amelyben Isten a t\u00f6rv\u00e9nyt a sz\u00edvekbe \u00edrja, \u00e9s hol id\u00e9zi ezt a Zsid\u00f3khoz \u00edrt lev\u00e9l?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 620.0,
+  "io_p50": 616.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 476.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9ri Jeremi\u00e1s az \u00faj sz\u00f6vets\u00e9get, amelyben Isten a t\u00f6rv\u00e9nyt a sz\u00edvekbe \u00edrja, \u00e9s hol id\u00e9zi ezt a Zsid\u00f3khoz \u00edrt lev\u00e9l?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 369.0,
+  "io_p50": 366.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 365.0
+ },
+ "POST /v2/search {\"q\": \"Hol l\u00e1tja D\u00e1niel az Emberfi\u00e1t az \u00e9g felh\u0151in elj\u00f6nni, \u00e9s hol hivatkozik erre J\u00e9zus a f\u0151tan\u00e1cs el\u0151tt?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 643.0,
+  "io_p50": 640.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 237.0
+ },
+ "POST /v2/search {\"q\": \"Hol l\u00e1tja D\u00e1niel az Emberfi\u00e1t az \u00e9g felh\u0151in elj\u00f6nni, \u00e9s hol hivatkozik erre J\u00e9zus a f\u0151tan\u00e1cs el\u0151tt?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 549.0,
+  "io_p50": 547.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 227.0
+ },
+ "POST /v2/search {\"q\": \"Hol siratja R\u00e1hel a gyermekeit Jeremi\u00e1sn\u00e1l, \u00e9s hol kapcsolja ezt M\u00e1t\u00e9 a betlehemi gyermekgyilkoss\u00e1ghoz?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 649.0,
+  "io_p50": 646.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 412.0
+ },
+ "POST /v2/search {\"q\": \"Hol siratja R\u00e1hel a gyermekeit Jeremi\u00e1sn\u00e1l, \u00e9s hol kapcsolja ezt M\u00e1t\u00e9 a betlehemi gyermekgyilkoss\u00e1ghoz?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 584.0,
+  "io_p50": 579.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 208.0
+ },
+ "POST /v2/search {\"q\": \"Melyik \u00e9zsai\u00e1si szakaszt olvassa fel J\u00e9zus a n\u00e1z\u00e1reti zsinag\u00f3g\u00e1ban, \u00e9s hol mondja, hogy ma teljesedett be?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 645.0,
+  "io_p50": 642.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 226.0
+ },
+ "POST /v2/search {\"q\": \"Melyik \u00e9zsai\u00e1si szakaszt olvassa fel J\u00e9zus a n\u00e1z\u00e1reti zsinag\u00f3g\u00e1ban, \u00e9s hol mondja, hogy ma teljesedett be?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 472.0,
+  "io_p50": 468.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 212.0
+ },
+ "POST /v2/search {\"q\": \"Hol sz\u00f3l \u00c9zsai\u00e1s a puszt\u00e1ban ki\u00e1lt\u00f3 hangr\u00f3l, \u00e9s melyik evang\u00e9liumok vonatkoztatj\u00e1k ezt Keresztel\u0151 J\u00e1nosra?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 1466.0,
+  "io_p50": 1460.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 479.0
+ },
+ "POST /v2/search {\"q\": \"Hol sz\u00f3l \u00c9zsai\u00e1s a puszt\u00e1ban ki\u00e1lt\u00f3 hangr\u00f3l, \u00e9s melyik evang\u00e9liumok vonatkoztatj\u00e1k ezt Keresztel\u0151 J\u00e1nosra?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 792.0,
+  "io_p50": 788.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 475.0
+ },
+ "POST /v2/search {\"q\": \"Hol l\u00e1tja Nebukadneccar a k\u0151t, amely emberi k\u00e9z n\u00e9lk\u00fcl szakad ki \u00e9s \u00f6sszez\u00fazza a szobrot?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 750.0,
+  "io_p50": 746.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 603.0
+ },
+ "POST /v2/search {\"q\": \"Hol l\u00e1tja Nebukadneccar a k\u0151t, amely emberi k\u00e9z n\u00e9lk\u00fcl szakad ki \u00e9s \u00f6sszez\u00fazza a szobrot?\", \"lang\": \"en\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 611.0,
+  "io_p50": 604.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 990.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3 a hetven h\u00e9tr\u0151l sz\u00f3l\u00f3 pr\u00f3f\u00e9cia, amelyben a felkent fejedelem kiirtatik?\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 566.0,
+  "io_p50": 565.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 284.0
+ },
+ "POST /v2/search {\"q\": \"Hol olvashat\u00f3 a hetven h\u00e9tr\u0151l sz\u00f3l\u00f3 pr\u00f3f\u00e9cia, amelyben a felkent fejedelem kiirtatik?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 560.0,
+  "io_p50": 555.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 258.0
+ },
+ "POST /v2/search {\"q\": \"Hol besz\u00e9l D\u00e1niel a puszt\u00edt\u00f3 ut\u00e1latoss\u00e1gr\u00f3l, \u00e9s hol hivatkozik r\u00e1 J\u00e9zus?\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 613.0,
+  "io_p50": 606.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 600.0
+ },
+ "POST /v2/search {\"q\": \"Hol besz\u00e9l D\u00e1niel a puszt\u00edt\u00f3 ut\u00e1latoss\u00e1gr\u00f3l, \u00e9s hol hivatkozik r\u00e1 J\u00e9zus?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 513.0,
+  "io_p50": 508.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 391.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja D\u00e1niel, hogy a f\u00f6ld por\u00e1ban alv\u00f3k k\u00f6z\u00fcl n\u00e9melyek \u00f6r\u00f6k \u00e9letre, m\u00e1sok \u00f6r\u00f6k gyal\u00e1zatra \u00e9brednek?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 624.0,
+  "io_p50": 621.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 354.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edrja D\u00e1niel, hogy a f\u00f6ld por\u00e1ban alv\u00f3k k\u00f6z\u00fcl n\u00e9melyek \u00f6r\u00f6k \u00e9letre, m\u00e1sok \u00f6r\u00f6k gyal\u00e1zatra \u00e9brednek?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 598.0,
+  "io_p50": 594.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 197.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9r Isten \u00faj eget \u00e9s \u00faj f\u00f6ldet, az \u00d3sz\u00f6vets\u00e9gben \u00e9s a Jelen\u00e9sek k\u00f6nyv\u00e9ben is?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 586.0,
+  "io_p50": 582.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 359.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9r Isten \u00faj eget \u00e9s \u00faj f\u00f6ldet, az \u00d3sz\u00f6vets\u00e9gben \u00e9s a Jelen\u00e9sek k\u00f6nyv\u00e9ben is?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 436.0,
+  "io_p50": 434.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 279.0
+ },
+ "POST /v2/search {\"q\": \"Hol j\u00f6vend\u00f6li a pr\u00f3f\u00e9ta, hogy a n\u00e9pek ekevass\u00e1 kov\u00e1csolj\u00e1k a kardjaikat?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 519.0,
+  "io_p50": 517.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 254.0
+ },
+ "POST /v2/search {\"q\": \"Hol j\u00f6vend\u00f6li a pr\u00f3f\u00e9ta, hogy a n\u00e9pek ekevass\u00e1 kov\u00e1csolj\u00e1k a kardjaikat?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 425.0,
+  "io_p50": 421.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 219.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja a pr\u00f3f\u00e9ta \u00e9s J\u00e9zus is, hogy a nap els\u00f6t\u00e9tedik, a hold nem ad f\u00e9nyt \u00e9s a csillagok lehullanak?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 649.0,
+  "io_p50": 645.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 296.0
+ },
+ "POST /v2/search {\"q\": \"Hol mondja a pr\u00f3f\u00e9ta \u00e9s J\u00e9zus is, hogy a nap els\u00f6t\u00e9tedik, a hold nem ad f\u00e9nyt \u00e9s a csillagok lehullanak?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 421.0,
+  "io_p50": 416.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 120.0
+ },
+ "POST /v2/search {\"q\": \"Hol szerepel az id\u0151, id\u0151k \u00e9s f\u00e9l id\u0151 kifejez\u00e9s D\u00e1nieln\u00e9l \u00e9s a Jelen\u00e9sek k\u00f6nyv\u00e9ben?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 494.0,
+  "io_p50": 488.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 734.0
+ },
+ "POST /v2/search {\"q\": \"Hol szerepel az id\u0151, id\u0151k \u00e9s f\u00e9l id\u0151 kifejez\u00e9s D\u00e1nieln\u00e9l \u00e9s a Jelen\u00e9sek k\u00f6nyv\u00e9ben?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 462.0,
+  "io_p50": 456.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 590.0
+ },
+ "POST /v2/search {\"q\": \"Hol kapja D\u00e1niel a parancsot, hogy pecs\u00e9telje le a k\u00f6nyvet a v\u00e9g idej\u00e9ig, \u00e9s hol mondja a Jelen\u00e9sek az ellenkez\u0151j\u00e9t?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 429.0,
+  "io_p50": 423.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 512.0
+ },
+ "POST /v2/search {\"q\": \"Hol kapja D\u00e1niel a parancsot, hogy pecs\u00e9telje le a k\u00f6nyvet a v\u00e9g idej\u00e9ig, \u00e9s hol mondja a Jelen\u00e9sek az ellenkez\u0151j\u00e9t?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 420.0,
+  "io_p50": 416.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 368.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9ri a Biblia, hogy Isten elnyeli a hal\u00e1lt \u00e9s let\u00f6r\u00f6l minden k\u00f6nnyet?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 462.0,
+  "io_p50": 457.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 684.0
+ },
+ "POST /v2/search {\"q\": \"Hol \u00edg\u00e9ri a Biblia, hogy Isten elnyeli a hal\u00e1lt \u00e9s let\u00f6r\u00f6l minden k\u00f6nnyet?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 621.0,
+  "io_p50": 618.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 325.0
+ },
+ "POST /v2/search {\"q\": \"Hol van le\u00edrva, hogy a S\u00e1t\u00e1nt ezer \u00e9vre megk\u00f6t\u00f6zik \u00e9s a m\u00e9lys\u00e9gbe vetik?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 1564.0,
+  "io_p50": 1560.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 451.0
+ },
+ "POST /v2/search {\"q\": \"Hol van le\u00edrva, hogy a S\u00e1t\u00e1nt ezer \u00e9vre megk\u00f6t\u00f6zik \u00e9s a m\u00e9lys\u00e9gbe vetik?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 4416.0,
+  "io_p50": 4413.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 332.0
+ },
+ "POST /v2/search {\"q\": \"Hol jelenik meg a falon a titokzatos \u00edr\u00e1s, \u00e9s mit jelent a mene, tekel, ufarszin?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 2044.0,
+  "io_p50": 2041.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 456.0
+ },
+ "POST /v2/search {\"q\": \"Hol jelenik meg a falon a titokzatos \u00edr\u00e1s, \u00e9s mit jelent a mene, tekel, ufarszin?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 997.0,
+  "io_p50": 991.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 397.0
+ },
+ "POST /v2/search {\"q\": \"Hol hasonl\u00edtja Isten mag\u00e1t a fazekashoz Jeremi\u00e1sn\u00e1l, \u00e9s hol haszn\u00e1lja P\u00e1l ugyanezt a k\u00e9pet?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 1175.0,
+  "io_p50": 1172.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 688.0
+ },
+ "POST /v2/search {\"q\": \"Hol hasonl\u00edtja Isten mag\u00e1t a fazekashoz Jeremi\u00e1sn\u00e1l, \u00e9s hol haszn\u00e1lja P\u00e1l ugyanezt a k\u00e9pet?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 892.0,
+  "io_p50": 887.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 596.0
+ },
+ "POST /v2/search {\"q\": \"Hol j\u00f6vend\u00f6li Jeremi\u00e1s a hetven \u00e9vig tart\u00f3 babiloni fogs\u00e1got, \u00e9s hol olvas err\u0151l D\u00e1niel?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 1112.0,
+  "io_p50": 1109.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 609.0
+ },
+ "POST /v2/search {\"q\": \"Hol j\u00f6vend\u00f6li Jeremi\u00e1s a hetven \u00e9vig tart\u00f3 babiloni fogs\u00e1got, \u00e9s hol olvas err\u0151l D\u00e1niel?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 1081.0,
+  "io_p50": 1077.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 489.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah foretell that the virgin will bear a son called Immanuel, and where does Matthew quote it?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 1690.0,
+  "io_p50": 1687.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 434.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah foretell that the virgin will bear a son called Immanuel, and where does Matthew quote it?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 1219.0,
+  "io_p50": 1214.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 473.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah promise a child called Wonderful Counselor, Mighty God, Prince of Peace?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 1243.0,
+  "io_p50": 1239.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 296.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah promise a child called Wonderful Counselor, Mighty God, Prince of Peace?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 1148.0,
+  "io_p50": 1144.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 251.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jeremiah promise a new covenant with the law written on hearts, and where does Hebrews quote it?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 1583.0,
+  "io_p50": 1578.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 617.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jeremiah promise a new covenant with the law written on hearts, and where does Hebrews quote it?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 629.0,
+  "io_p50": 625.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 417.0
+ },
+ "POST /v2/search {\"q\": \"Where does Daniel see the Son of Man coming on the clouds, and where does Jesus refer to it before the council?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1143.0,
+  "io_p50": 1141.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 254.0
+ },
+ "POST /v2/search {\"q\": \"Where does Daniel see the Son of Man coming on the clouds, and where does Jesus refer to it before the council?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 1339.0,
+  "io_p50": 1336.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 184.0
+ },
+ "POST /v2/search {\"q\": \"Where does Rachel weep for her children in Jeremiah, and where does Matthew link it to the killing of Bethlehem's children?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 1486.0,
+  "io_p50": 1480.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 484.0
+ },
+ "POST /v2/search {\"q\": \"Where does Rachel weep for her children in Jeremiah, and where does Matthew link it to the killing of Bethlehem's children?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 899.0,
+  "io_p50": 895.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 350.0
+ },
+ "POST /v2/search {\"q\": \"Which Isaiah passage does Jesus read in the Nazareth synagogue, saying it is fulfilled today?\", \"lang\": \"hu\"}": {
+  "compute_p50": 7.0,
+  "compute_p95": 7.0,
+  "compute_max": 7.0,
+  "total_p50": 848.0,
+  "io_p50": 841.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 634.0
+ },
+ "POST /v2/search {\"q\": \"Which Isaiah passage does Jesus read in the Nazareth synagogue, saying it is fulfilled today?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 744.0,
+  "io_p50": 738.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 496.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah speak of a voice calling in the wilderness, and which gospels apply it to John the Baptist?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 791.0,
+  "io_p50": 786.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 389.0
+ },
+ "POST /v2/search {\"q\": \"Where does Isaiah speak of a voice calling in the wilderness, and which gospels apply it to John the Baptist?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 712.0,
+  "io_p50": 706.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 400.0
+ },
+ "POST /v2/search {\"q\": \"Where does Nebuchadnezzar see a stone cut out without human hands that crushes the statue?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 877.0,
+  "io_p50": 873.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 669.0
+ },
+ "POST /v2/search {\"q\": \"Where does Nebuchadnezzar see a stone cut out without human hands that crushes the statue?\", \"lang\": \"en\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 719.0,
+  "io_p50": 713.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 716.0
+ },
+ "POST /v2/search {\"q\": \"Where is the prophecy of the seventy weeks in which the anointed one is cut off?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 935.0,
+  "io_p50": 932.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 553.0
+ },
+ "POST /v2/search {\"q\": \"Where is the prophecy of the seventy weeks in which the anointed one is cut off?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 865.0,
+  "io_p50": 860.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 509.0
+ },
+ "POST /v2/search {\"q\": \"Where does Daniel speak of the abomination of desolation, and where does Jesus refer to it?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 945.0,
+  "io_p50": 943.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 437.0
+ },
+ "POST /v2/search {\"q\": \"Where does Daniel speak of the abomination of desolation, and where does Jesus refer to it?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 901.0,
+  "io_p50": 897.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 110.0
+ },
+ "POST /v2/search {\"q\": \"Where does Daniel write that those who sleep in the dust will awake, some to everlasting life and some to shame?\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 946.0,
+  "io_p50": 944.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 431.0
+ },
+ "POST /v2/search {\"q\": \"Where does Daniel write that those who sleep in the dust will awake, some to everlasting life and some to shame?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 455.0,
+  "io_p50": 452.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 268.0
+ },
+ "POST /v2/search {\"q\": \"Where does God promise a new heaven and a new earth, in the Old Testament and in Revelation?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 747.0,
+  "io_p50": 741.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 484.0
+ },
+ "POST /v2/search {\"q\": \"Where does God promise a new heaven and a new earth, in the Old Testament and in Revelation?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 434.0,
+  "io_p50": 430.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 244.0
+ },
+ "POST /v2/search {\"q\": \"Where does a prophet foretell that nations will beat their swords into plowshares?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 596.0,
+  "io_p50": 591.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 663.0
+ },
+ "POST /v2/search {\"q\": \"Where does a prophet foretell that nations will beat their swords into plowshares?\", \"lang\": \"en\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 468.0,
+  "io_p50": 464.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 523.0
+ },
+ "POST /v2/search {\"q\": \"Where do a prophet and Jesus both say the sun will darken, the moon give no light and the stars fall?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 749.0,
+  "io_p50": 746.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"Where do a prophet and Jesus both say the sun will darken, the moon give no light and the stars fall?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 443.0,
+  "io_p50": 440.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 263.0
+ },
+ "POST /v2/search {\"q\": \"Where does the phrase time, times and half a time appear in Daniel and Revelation?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 640.0,
+  "io_p50": 635.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 673.0
+ },
+ "POST /v2/search {\"q\": \"Where does the phrase time, times and half a time appear in Daniel and Revelation?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 520.0,
+  "io_p50": 515.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 390.0
+ },
+ "POST /v2/search {\"q\": \"Where is Daniel told to seal the book until the time of the end, and where does Revelation say the opposite?\", \"lang\": \"hu\"}": {
+  "compute_p50": 6.0,
+  "compute_p95": 6.0,
+  "compute_max": 6.0,
+  "total_p50": 769.0,
+  "io_p50": 763.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 471.0
+ },
+ "POST /v2/search {\"q\": \"Where is Daniel told to seal the book until the time of the end, and where does Revelation say the opposite?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 506.0,
+  "io_p50": 501.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 337.0
+ },
+ "POST /v2/search {\"q\": \"Where does the Bible promise that God will swallow up death and wipe away every tear?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 613.0,
+  "io_p50": 608.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 784.0
+ },
+ "POST /v2/search {\"q\": \"Where does the Bible promise that God will swallow up death and wipe away every tear?\", \"lang\": \"en\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 742.0,
+  "io_p50": 737.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 427.0
+ },
+ "POST /v2/search {\"q\": \"Where is it written that Satan is bound for a thousand years and thrown into the abyss?\", \"lang\": \"hu\"}": {
+  "compute_p50": 5.0,
+  "compute_p95": 5.0,
+  "compute_max": 5.0,
+  "total_p50": 706.0,
+  "io_p50": 701.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 532.0
+ },
+ "POST /v2/search {\"q\": \"Where is it written that Satan is bound for a thousand years and thrown into the abyss?\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 591.0,
+  "io_p50": 589.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 436.0
+ },
+ "POST /v2/search {\"q\": \"Where does the mysterious writing appear on the wall, and what do mene, tekel, parsin mean?\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 836.0,
+  "io_p50": 835.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 199.0
+ },
+ "POST /v2/search {\"q\": \"Where does the mysterious writing appear on the wall, and what do mene, tekel, parsin mean?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 442.0,
+  "io_p50": 439.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 293.0
+ },
+ "POST /v2/search {\"q\": \"Where does God compare himself to a potter in Jeremiah, and where does Paul use the same image?\", \"lang\": \"hu\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 679.0,
+  "io_p50": 676.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 281.0
+ },
+ "POST /v2/search {\"q\": \"Where does God compare himself to a potter in Jeremiah, and where does Paul use the same image?\", \"lang\": \"en\"}": {
+  "compute_p50": 3.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 438.0,
+  "io_p50": 435.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 368.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jeremiah foretell seventy years of Babylonian exile, and where does Daniel read about it?\", \"lang\": \"hu\"}": {
+  "compute_p50": 4.0,
+  "compute_p95": 4.0,
+  "compute_max": 4.0,
+  "total_p50": 554.0,
+  "io_p50": 550.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 728.0
+ },
+ "POST /v2/search {\"q\": \"Where does Jeremiah foretell seventy years of Babylonian exile, and where does Daniel read about it?\", \"lang\": \"en\"}": {
+  "compute_p50": 8.0,
+  "compute_p95": 8.0,
+  "compute_max": 8.0,
+  "total_p50": 469.0,
+  "io_p50": 461.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 613.0
+ },
+ "__all__": {
+  "n": 396,
+  "p50": 4.0,
+  "p95": 6.0,
+  "p99": 8.0,
+  "max": 17.0
+ }
+}
