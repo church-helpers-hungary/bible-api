@@ -1,0 +1,972 @@
+{
+ "POST /v2/search {\"q\": \"Jn 3,16-18\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"Jn 3,16-18\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"John 3:16-18\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"John 3:16-18\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"Jn 3.12,1-20\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 107.0
+ },
+ "POST /v2/search {\"q\": \"Jn 3.12,1-20\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 107.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16; 4,1-5\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 38.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16; 4,1-5\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 38.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3-4\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 458.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3-4\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 458.0
+ },
+ "POST /v2/search {\"q\": \"Mt 5-6\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 2.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 418.0
+ },
+ "POST /v2/search {\"q\": \"Mt 5-6\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 418.0
+ },
+ "POST /v2/search {\"q\": \"1Kor 13\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 69.0
+ },
+ "POST /v2/search {\"q\": \"1Kor 13\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 69.0
+ },
+ "POST /v2/search {\"q\": \"1 Kor 13,4-7\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 24.0
+ },
+ "POST /v2/search {\"q\": \"1 Kor 13,4-7\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 24.0
+ },
+ "POST /v2/search {\"q\": \"1. Kor 13\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 69.0
+ },
+ "POST /v2/search {\"q\": \"1. Kor 13\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 69.0
+ },
+ "POST /v2/search {\"q\": \"Ps 23\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 34.0
+ },
+ "POST /v2/search {\"q\": \"Ps 23\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 34.0
+ },
+ "POST /v2/search {\"q\": \"Zsolt 23\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 34.0
+ },
+ "POST /v2/search {\"q\": \"Zsolt 23\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 34.0
+ },
+ "POST /v2/search {\"q\": \"Zs 23,1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Zs 23,1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Gen 1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 159.0
+ },
+ "POST /v2/search {\"q\": \"Gen 1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 159.0
+ },
+ "POST /v2/search {\"q\": \"1M\u00f3z 1,1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"1M\u00f3z 1,1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"\u00c9n 2,1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"\u00c9n 2,1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Song 2:1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Song 2:1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jel 22,21\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jel 22,21\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Rev 22:21\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Rev 22:21\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jud 1,1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jud 1,1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"B\u00edr 5\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 159.0
+ },
+ "POST /v2/search {\"q\": \"B\u00edr 5\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 159.0
+ },
+ "POST /v2/search {\"q\": \"Mt 28,19-21\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 14.0
+ },
+ "POST /v2/search {\"q\": \"Mt 28,19-21\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 14.0
+ },
+ "POST /v2/search {\"q\": \"Ps 119\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 780.0
+ },
+ "POST /v2/search {\"q\": \"Ps 119\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 780.0
+ },
+ "POST /v2/search {\"q\": \"Ps 1-150\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1140.0
+ },
+ "POST /v2/search {\"q\": \"Ps 1-150\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 4.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1140.0
+ },
+ "POST /v2/search {\"q\": \"Acts 8\", \"lang\": \"hu\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 204.0
+ },
+ "POST /v2/search {\"q\": \"Acts 8\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 199.0
+ },
+ "POST /v2/search {\"q\": \"ApCsel 8,36-38\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 0.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"ApCsel 8,36-38\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 14.0
+ },
+ "POST /v2/search {\"q\": \"Ps 1;2;3\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 142.0
+ },
+ "POST /v2/search {\"q\": \"Ps 1;2;3\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 142.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16;17\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 16.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16;17\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 16.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,0-2\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 14.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,0-2\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 14.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,30-999\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 39.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,30-999\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 39.0
+ },
+ "POST /v2/search {\"q\": \"Mal 4\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 34.0
+ },
+ "POST /v2/search {\"q\": \"Mal 4\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 34.0
+ },
+ "POST /v2/search {\"q\": \"Jn 21,25\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jn 21,25\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Ps 119,170-200; 120\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 0.0,
+  "compute_max": 0.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 46.0
+ },
+ "POST /v2/search {\"q\": \"Ps 119,170-200; 120\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 46.0
+ },
+ "POST /v2/search {\"q\": \"Gen 1-40\", \"lang\": \"hu\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 4.0,
+  "io_p50": 2.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1653.0
+ },
+ "POST /v2/search {\"q\": \"Gen 1-40\", \"lang\": \"en\"}": {
+  "compute_p50": 2.0,
+  "compute_p95": 3.0,
+  "compute_max": 3.0,
+  "total_p50": 5.0,
+  "io_p50": 3.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 1653.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16,16,15\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"J\u00e1n 3,16,16,15\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 19.0
+ },
+ "POST /v2/search {\"q\": \"  Jn 3,16  \", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"  Jn 3,16  \", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jn \u0663,16\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jn \u0663,16\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Ruth 1,16\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Ruth 1,16\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Obad 1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 109.0
+ },
+ "POST /v2/search {\"q\": \"Obad 1\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 109.0
+ },
+ "POST /v2/search {\"q\": \"Abd 1,1-21\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 109.0
+ },
+ "POST /v2/search {\"q\": \"Abd 1,1-21\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 109.0
+ },
+ "POST /v2/search {\"q\": \"Jude 1,3\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Jude 1,3\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "POST /v2/search {\"q\": \"Phlm 1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 129.0
+ },
+ "POST /v2/search {\"q\": \"Phlm 1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 129.0
+ },
+ "POST /v2/search {\"q\": \"3Jn 1\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 74.0
+ },
+ "POST /v2/search {\"q\": \"3Jn 1\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 74.0
+ },
+ "POST /v2/search {\"q\": \"G26\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"G26\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 2.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"g26\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"g26\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"H3068\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 7.0,
+  "io_p50": 7.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 16610.0
+ },
+ "POST /v2/search {\"q\": \"H3068\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 6.0,
+  "io_p50": 6.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 16610.0
+ },
+ "POST /v2/search {\"q\": \"agap\u00e9 G26\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"agap\u00e9 G26\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"G3588\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 7.0,
+  "io_p50": 7.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 20849.0
+ },
+ "POST /v2/search {\"q\": \"G3588\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 7.0,
+  "io_p50": 7.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 20849.0
+ },
+ "POST /v2/search {\"q\": \"H99999\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 0.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 2.0
+ },
+ "POST /v2/search {\"q\": \"H99999\", \"lang\": \"en\"}": {
+  "compute_p50": 1.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 0.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 2.0
+ },
+ "POST /v2/search {\"q\": \"G0026\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 0.0,
+  "io_p50": 0.0,
+  "d1_statements": 0.0,
+  "d1_rows_read": 0.0
+ },
+ "POST /v2/search {\"q\": \"G0026\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 0.0,
+  "io_p50": 0.0,
+  "d1_statements": 0.0,
+  "d1_rows_read": 0.0
+ },
+ "POST /v2/search {\"q\": \"Jn 3,16 G26\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"Jn 3,16 G26\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "POST /v2/search {\"q\": \"H853 et\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 8.0,
+  "io_p50": 8.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 20297.0
+ },
+ "POST /v2/search {\"q\": \"H853 et\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 8.0,
+  "io_p50": 8.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 20297.0
+ },
+ "POST /v2/search {\"q\": \"(G2316)\", \"lang\": \"hu\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 2.0,
+  "io_p50": 2.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 3491.0
+ },
+ "POST /v2/search {\"q\": \"(G2316)\", \"lang\": \"en\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 3491.0
+ },
+ "POST /v2/search {\"q\": \"G26\"}": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 353.0
+ },
+ "__all__": {
+  "n": 1070,
+  "p50": 0.0,
+  "p95": 1.0,
+  "p99": 2.0,
+  "max": 3.0
+ }
+}

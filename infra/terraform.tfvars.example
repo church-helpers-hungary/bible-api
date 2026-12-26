@@ -1,0 +1,14 @@
+# Copy to terraform.tfvars (gitignored) and fill in. Never commit the real file.
+account_id          = "<cloudflare account id>"
+zone_id             = "<zone id of nyiregyhazimetodista.hu>"
+production_route_id = "<id of the route api.nyiregyhazimetodista.hu/*>"
+qdrant_url          = "<https://...cloud.qdrant.io:6333, no trailing slash>"
+qdrant_api_key      = "<qdrant api key>"
+# Neo4j for /v2/related, /v2/names, /v2/entities (M14, docs/DEPLOYMENT.md). Leave out = not configured (503 there)
+# neo4j_url      = "https://<id>.databases.neo4j.io"
+# neo4j_user     = "neo4j"
+# neo4j_password = "<password>"
+# production_workers_dev = true
+# enable_keepalive_cron  = false
+# beta.nyiregyhazimetodista.hu (docs/DEPLOYMENT.md): the three allowed addresses, placeholders only here
+beta_emails = ["<tester1@example.com>", "<tester2@example.com>", "<tester3@example.com>"]

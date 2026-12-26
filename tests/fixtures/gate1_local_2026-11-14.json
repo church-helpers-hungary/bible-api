@@ -1,0 +1,128 @@
+{
+ "/v2/words/G3588/occurrences?from=John.1.1": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 18.0,
+  "io_p50": 17.0,
+  "d1_statements": 5.0,
+  "d1_rows_read": 20953.0
+ },
+ "/v2/words/G3588/occurrences": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 9.0,
+  "io_p50": 8.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 20889.0
+ },
+ "/v2/words/H853/occurrences?from=Gen.1.1": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 17.0,
+  "io_p50": 16.0,
+  "d1_statements": 5.0,
+  "d1_rows_read": 20401.0
+ },
+ "/v2/words/H853/occurrences": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 9.0,
+  "io_p50": 9.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 20337.0
+ },
+ "/v2/words/G2532/occurrences?from=John.1.1": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 14.0,
+  "io_p50": 14.0,
+  "d1_statements": 5.0,
+  "d1_rows_read": 15547.0
+ },
+ "/v2/words/G2532/occurrences": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 7.0,
+  "io_p50": 7.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 15483.0
+ },
+ "/v2/words/H3068/occurrences?from=Ps.23.1": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 13.0,
+  "io_p50": 13.0,
+  "d1_statements": 5.0,
+  "d1_rows_read": 16714.0
+ },
+ "/v2/words/H3068/occurrences": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 8.0,
+  "io_p50": 8.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 16650.0
+ },
+ "/v2/words/G26/occurrences?from=John.13.34": {
+  "compute_p50": 0.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 4.0,
+  "d1_rows_read": 399.0
+ },
+ "/v2/read/Ps/119": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 3.0,
+  "io_p50": 2.0,
+  "d1_statements": 2.0,
+  "d1_rows_read": 5276.0
+ },
+ "/v2/read/Ps": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 4923.0
+ },
+ "/v2/verses/Ps.119.1/context?scope=pericope": {
+  "compute_p50": 1.0,
+  "compute_p95": 2.0,
+  "compute_max": 2.0,
+  "total_p50": 2.0,
+  "io_p50": 1.0,
+  "d1_statements": 1.0,
+  "d1_rows_read": 353.0
+ },
+ "/v2/words/G3588": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 0.0,
+  "d1_statements": 3.0,
+  "d1_rows_read": 9.0
+ },
+ "/v2/verses/Gen.1.1/words": {
+  "compute_p50": 0.0,
+  "compute_p95": 1.0,
+  "compute_max": 1.0,
+  "total_p50": 1.0,
+  "io_p50": 1.0,
+  "d1_statements": 4.0,
+  "d1_rows_read": 30.0
+ }
+}

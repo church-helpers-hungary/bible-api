@@ -1,6 +1,33 @@
-# Bible API - Rust Cloudflare Worker
+# Bible API
 
-A high-performance Bible reference parsing and verse lookup API built with Rust and deployed on Cloudflare Workers. Features intelligent context-aware parsing of Bible references in multiple formats.
+[![CI](https://github.com/church-helpers-hungary/bible-api/actions/workflows/ci.yml/badge.svg)](https://github.com/church-helpers-hungary/bible-api/actions/workflows/ci.yml)
+
+A Bible API in Rust, compiled to WebAssembly and running on Cloudflare Workers. It serves two versions side by side:
+
+| | What it does | Docs |
+|---|---|---|
+| **v2** `/v2/*` | Search by meaning and by words in Hungarian and English, chapter reader, Greek and Hebrew word study, a graph of people, places and events, and an MCP server for AI clients | [API_V2.md](docs/API_V2.md) |
+| **v1** `/suggest` | Parses references like `mt5,1-2;6,5-6` and returns the verses | [API_REFERENCE.md](API_REFERENCE.md) |
+
+```bash
+curl -s https://api.nyiregyhazimetodista.hu/v2/search -H 'content-type: application/json' -d '{"q":"Mi a legnagyobb parancsolat?","lang":"hu"}'
+```
+
+```bash
+curl -s 'https://api.nyiregyhazimetodista.hu/v2/names?q=Ruth%20%C3%A9s%20D%C3%A1vid%20kapcsolata'
+```
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md): the parts, what happens in a search, source map
+- [API v2](docs/API_V2.md): routes, fields, MCP tools
+- [Build and deployment](docs/DEPLOYMENT.md): CI pipeline, local setup, release steps
+- [Licensed data](docs/LICENSED_DATA.md): which Bible texts are not in this repository, and what changes without them
+- [bible-research](https://github.com/church-helpers-hungary/bible-research): how the search was researched and the data built, plus the web, iPhone and Mac apps
+
+---
+
+# v1: reference parser
 
 ## 🚀 Features
 
@@ -148,7 +175,7 @@ curl "https://api.nyiregyhazimetodista.hu/suggest"
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd rust-api
+   cd bible-api
    ```
 
 2. **Set up environment configuration**
@@ -462,70 +489,7 @@ Development and testing dependencies:
 
 ### CI/CD Integration
 
-#### GitHub Actions Example
-For automated deployments with comprehensive testing:
-
-```yaml
-name: Deploy Rust API Worker
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      
-      - name: Install Rust
-        uses: actions-rs/toolchain@v1
-        with:
-          toolchain: stable
-          target: wasm32-unknown-unknown
-      
-      - name: Install tarpaulin
-        run: cargo install cargo-tarpaulin
-      
-      - name: Run tests and coverage
-        run: |
-          make test
-          make coverage-ci
-      
-      - name: Upload coverage reports
-        uses: codecov/codecov-action@v3
-        with:
-          file: ./coverage/cobertura.xml
-
-  deploy:
-    needs: test
-    runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      
-      - name: Install Rust
-        uses: actions-rs/toolchain@v1
-        with:
-          toolchain: stable
-          target: wasm32-unknown-unknown
-      
-      - name: Build Worker
-        run: make build
-      
-      - name: Deploy to Cloudflare Workers
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          command: deploy --env=""
-```
+The pipeline is [`.github/workflows/ci.yml`](.github/workflows/ci.yml); see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## ⚡ Performance
 

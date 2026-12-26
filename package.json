@@ -1,0 +1,8 @@
+{
+  "name": "rust-api",
+  "private": true,
+  "description": "Pins the Wrangler CLI used for this Worker (npx wrangler resolves this copy).",
+  "devDependencies": {
+    "wrangler": "4.162.0"
+  }
+}

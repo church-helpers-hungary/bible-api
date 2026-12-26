@@ -52,8 +52,19 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Generated documentation files
-api-docs.html
 
 sample
 .wrangler
+scripts/parity_report.json
+
+# local secrets for wrangler dev
+.dev.vars
+
+# generated SQL for the remote bible_v2 load (scripts/v2_remote_load_sql.py)
+remote_load/
+
+# copyrighted Bible text: never commit (docs/LICENSED_DATA.md)
+src/v2/data/headings_licensed.rs
+tests/fixtures/v2/title_replay.json
+scripts/parity_cases.json
+tests/fixtures/v1_snapshot_*.json
